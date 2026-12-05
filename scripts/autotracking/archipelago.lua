@@ -162,6 +162,7 @@ function onClear(slot_data)
 	end
 	apply_slot_data(slot_data)
 	Tracker:FindObjectForCode("chardiff").CurrentStage = slot_data["difficulty"]
+	Tracker:FindObjectForCode("presets").CurrentStage = slot_data["custom_night_challenges"]
 	Tracker:FindObjectForCode("cadetstories").CurrentStage = slot_data["stories"]
 	Tracker:FindObjectForCode("death").CurrentStage = slot_data["jumpscaresanity"]
 	Tracker:FindObjectForCode("goal").CurrentStage = slot_data["goal"]

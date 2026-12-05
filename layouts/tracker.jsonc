@@ -51,16 +51,33 @@
           "type": "tabbed",
           "tabs": [
             {
-              "title": "Animatronics Available",
+              "title": "Animatronics Available Terminal",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+              "title": "Classic Roster",
               "content": {
                 "type": "map",
                 "maps": [
-                  "Animatronics_Available"
+                  "animatronics_available"
+                ]
+              }
+            },
+                  {
+              "title": "4LD Roster",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "4ld_animatronics_available"
+                ]
+              }
+            }
                 ]
               }
             },
             {
-              "title": "Salvages",
+              "title": "Salvage Location Blueprints",
               "content": {
                 "type": "tabbed",
                 "tabs": [
@@ -139,6 +156,21 @@
           "content": [
             {
               "type": "group",
+              "header": "Upgrades",
+              "dock": "left",
+              "content": {
+                "type": "layout",
+                "key": "upgrades_grid"
+              }
+            }
+          ]
+        },
+        {
+          "type": "dock",
+          "dock": "bottom",
+          "content": [
+            {
+              "type": "group",
               "header": "Good Ending + Files",
               "dock": "left",
               "margin": "0,0,3,0",
@@ -156,15 +188,6 @@
               "content": {
                 "type": "layout",
                 "key": "evil_ending"
-              }
-            },
-            {
-              "type": "group",
-              "header": "Upgrades",
-              "dock": "left",
-              "content": {
-                "type": "layout",
-                "key": "upgrades_grid"
               }
             },
             {
@@ -191,7 +214,12 @@
           "type": "tabbed",
           "tabs": [
             {
-              "title": "Animatronics Available",
+              "title": "Custom Night Access Terminal",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+              "title": "Classic Roster",
               "content": {
                 "type": "map",
                 "maps": [
@@ -199,8 +227,38 @@
                 ]
               }
             },
+                  {
+              "title": "4LD Roster",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "4LD_Animatronics_Available"
+                ]
+              }
+            },
+                  {
+              "title": "Standard Presets",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "Standard_Presets"
+                ]
+              }
+            },
+                  {
+              "title": "Special Presets",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "Special_Presets"
+                ]
+              }
+            }
+                ]
+              }
+            },
             {
-              "title": "Salvages",
+              "title": "Salvage Location Blueprints",
               "content": {
                 "type": "tabbed",
                 "tabs": [

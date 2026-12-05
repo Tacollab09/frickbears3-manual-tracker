@@ -55,12 +55,19 @@
                 "head_start_upgrade",
                 "early_investment_upgrade",
                 "fuzzy_dice_upgrade",
+                "surroundsound_upgrade",
                 "progressive_mini_multiplier_upgrade",
                 "backdoor_trading_upgrade",
                 "superfan_upgrade",
+                "crudcash_upgrade",
                 "felixs_loan_upgrade",
+                "elongator_upgrade",
                 "bear_change_upgrade",
                 "retina_burner_upgrade",
+                "new_bulbs_upgrade",
+                "lockdown_upgrade",
+                "block_1_upgrade",
+                "flashcart_upgrade",
                 "cupcake_cart"
 
               ],
@@ -69,14 +76,21 @@
                 "late_start_upgrade",
                 "tasty_investment_upgrade",
                 "upgrade_commander_upgrade",
+                "rasc_upgrade",
                 "all_ears_upgrade",
                 "employee_discount_upgrade",
+                "fredtv_upgrade",
+                "midas_touch_upgrade",
                 "cam_radar_upgrade",
+                "supplycloset_upgrade",
                 "overstock_upgrade",
                 "power_ac_upgrade",
+                "improved_insulation_upgrade",
+                "mini_reaper_upgrade",
                 "spawnkiller_upgrade",
                 "mangle_cart",
-                "anim_cart"
+                "anim_cart",
+                "childrens_drawings_upgrade"
               ]
             ]
           }
@@ -365,7 +379,7 @@
         "margin": "0,0",
         "h_alignment": "center",
         "rows": [
-          ["death","cadetstories", "chardiff", "goal"]
+          ["death","cadetstories", "presets", "chardiff", "goal"]
         ]
       }
     ]

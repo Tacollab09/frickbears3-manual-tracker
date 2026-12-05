@@ -1,0 +1,1296 @@
+[
+  {
+    "name": "4 Layers Down Animatronic Checks",
+    "children": [
+      {
+    // ROW ONE    
+    "name": "Jack-O-Bonnie",
+    "access_rules": [
+      "pump_bonnie_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Jack-O-Bonnie Active",
+        "item_count": 1
+      },
+      {
+        "name": "Jack-O-Bonnie Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Jack-O-Bonnie's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 112,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Jack-O-Chica",
+    "access_rules": [
+      "pump_chica_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Jack-O-Chica Active",
+        "item_count": 1
+      },
+      {
+        "name": "Jack-O-Chica Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Jack-O-Chica's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 247,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Nightmare Mangle",
+    "access_rules": [
+      "NM_Mangle_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Nightmare Mangle Active",
+        "item_count": 1
+      },
+      {
+        "name": "Nightmare Mangle Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Nightmare Mangle's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 383,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Security",
+    "access_rules": [
+      "Secure_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Security Active",
+        "item_count": 1
+      },
+      {
+        "name": "Security Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Security's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 518,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Endoplush",
+    "access_rules": [
+      "endoplush_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Endoplush Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Endoplush's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 654,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Deedee",
+    "access_rules": [
+      "deedee_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Deedee Active",
+        "item_count": 1
+      },
+      {
+        "name": "Deedee Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View DeeDee's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 790,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Foxy.EXE",
+    "access_rules": [
+      "foxyexe_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Foxy.EXE Active",
+        "item_count": 1
+      },
+      {
+        "name": "Foxy.EXE Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Foxy.EXE's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 925,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Chica's Magic Rainbow",
+    "access_rules": [
+      "rainbow_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Chica's Magic Rainbow Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Chica's Magic Rainbow's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1061,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Ennard",
+    "access_rules": [
+      "ennard_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Ennard Active",
+        "item_count": 1
+      },
+      {
+        "name": "Ennard Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Ennard's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1196,
+        "y": 242
+      }
+    ]
+  },
+  {
+    "name": "Vlad & Clara",
+    "access_rules": [
+      "vladandclara_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Vlad & Clara Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Vlad & Clara's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1332,
+        "y": 242
+      }
+    ]
+  },
+  // ROW TWO
+  {
+    "name": "Yenndo",
+    "access_rules": [
+      "yenndo_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Yenndo Active",
+        "item_count": 1
+      },
+      {
+        "name": "Yenndo Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Yenndo's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 112,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Bonnet",
+    "access_rules": [
+      "bonnet_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Bonnet Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Bonnet's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 247,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Electrobab",
+    "access_rules": [
+      "elecbab_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Electrobab Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Electrobab's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 383,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Scraptrap",
+    "access_rules": [
+      "scraptrap_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Scraptrap Active",
+        "item_count": 1
+      },
+      {
+        "name": "Scraptrap Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Scraptrap's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 518,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Trash & The Gang",
+    "access_rules": [
+      "trashgang_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Trash & The Gang Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Trash & The Gang's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 654,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Mr. Hugs",
+    "access_rules": [
+      "mr.hugs_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Mr. Hugs Active",
+        "item_count": 1
+      },
+      {
+        "name": "Mr. Hugs Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Mr. Hug's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 790,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Happy Frog",
+    "access_rules": [
+      "happyfrog_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Happy Frog Active",
+        "item_count": 1
+      },
+      {
+        "name": "Happy Frog Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Happy Frog's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 925,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Pigpatch",
+    "access_rules": [
+      "pigpatch_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Pigpatch Active",
+        "item_count": 1
+      },
+      {
+        "name": "Pigpatch Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Pigpatch's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1061,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Neddbear",
+    "access_rules": [
+      "neddbear_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Neddbear Active",
+        "item_count": 1
+      },
+      {
+        "name": "Neddbear Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Neddbear's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1196,
+        "y": 423
+      }
+    ]
+  },
+  {
+    "name": "Orville",
+    "access_rules": [
+      "orville_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Orville Active",
+        "item_count": 1
+      },
+      {
+        "name": "Orville Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Orville's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1332,
+        "y": 423
+      }
+    ]
+  },
+  // ROW THREE
+  {
+    "name": "Grimm Foxy",
+    "access_rules": [
+      "grimmfoxy_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Grimm Foxy Active",
+        "item_count": 1
+      },
+      {
+        "name": "Grimm Foxy Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Grimm Foxy's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 112,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "Freddy Frostbear",
+    "access_rules": [
+      "frostbear_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Freddy Frostbear Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Freddy Frostbear's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 247,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "Glamrock Freddy",
+    "access_rules": [
+      "glamfreddy_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Glamrock Freddy Active",
+        "item_count": 1
+      },
+      {
+        "name": "Glamrock Freddy Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Glamrock Freddy's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 383,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "Roxanne Wolf",
+    "access_rules": [
+      "roxy_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Roxanne Wolf Active",
+        "item_count": 1
+      },
+      {
+        "name": "Roxanne Wolf Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Roxanne Wolf's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 518,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "Montgomery Gator",
+    "access_rules": [
+      "monty_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Montgomery Gator Active",
+        "item_count": 1
+      },
+      {
+        "name": "Montgomery Gator Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Montgomery Gator's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 653,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "Glamrock Chica",
+    "access_rules": [
+      "glamchica_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Glamrock Chica Active",
+        "item_count": 1
+      },
+      {
+        "name": "Glamrock Chica Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Glamrock Chica's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 790,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "Sun & Moon",
+    "access_rules": [
+      "sunandmoon_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Sun & Moon Active",
+        "item_count": 1
+      },
+      {
+        "name": "Sun & Moon Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Sun & Moon's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 925,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "DJ Music Man",
+    "access_rules": [
+      "djmusic_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with DJ Music Man Active",
+        "item_count": 1
+      },
+      {
+        "name": "DJ Music Man Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View DJ Music Man's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1061,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "M.X.E.S.",
+    "access_rules": [
+      "mxes_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with M.X.E.S. Active",
+        "item_count": 1
+      },
+      {
+        "name": "M.X.E.S. Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View M.X.E.S.'s Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1196,
+        "y": 602
+      }
+    ]
+  },
+  {
+    "name": "The Mimic",
+    "access_rules": [
+      "mimic_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with The Mimic Active",
+        "item_count": 1
+      },
+      {
+        "name": "The Mimic Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View The Mimic's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1332,
+        "y": 602
+      }
+    ]
+  },
+  // ROW FOUR
+  {
+    "name": "Jackie",
+    "access_rules": [
+      "jackie_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Jackie Active",
+        "item_count": 1
+      },
+      {
+        "name": "Jackie Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Jackie's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 112,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "Big Top",
+    "access_rules": [
+      "bigtop_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Big Top Active",
+        "item_count": 1
+      },
+      {
+        "name": "Big Top Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Big Top's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 247,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "Captain Cobalt",
+    "access_rules": [
+      "capcobalt_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Captain Cobalt Active",
+        "item_count": 1
+      },
+      {
+        "name": "Captain Cobalt Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Captain Cobalt's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 383,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "White Tiger",
+    "access_rules": [
+      "wtiger_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with White Tiger Active",
+        "item_count": 1
+      },
+      {
+        "name": "View White Tiger's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 518,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "Sleepy Moon",
+    "access_rules": [
+      "sleepmoon_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Sleepy Moon Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Sleepy Moon's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 653,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "Very Important Pig",
+    "access_rules": [
+      "vip_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with V.I.P. Active",
+        "item_count": 1
+      },
+      {
+        "name": "V.I.P. Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View V.I.P.'s Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 789,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "Ralph",
+    "access_rules": [
+      "ralph_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Ralph Active",
+        "item_count": 1
+      },
+      {
+        "name": "Ralph Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Ralph's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 925,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "Springbonnie?",
+    "access_rules": [
+      "pitbonnie_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Springbonnie? Active",
+        "item_count": 1
+      },
+      {
+        "name": "Springbonnie? Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Springbonnie?'s Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1061,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "The Reagent",
+    "access_rules": [
+      "reagent_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with The Reagent Active",
+        "item_count": 1
+      },
+      {
+        "name": "The Reagent Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View The Reagent's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1196,
+        "y": 783
+      }
+    ]
+  },
+  {
+    "name": "Doofas",
+    "access_rules": [
+      "doofas_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Doofas Active",
+        "item_count": 1
+      },
+      {
+        "name": "View Doofas's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 1332,
+        "y": 783
+      }
+    ]
+  },
+  // ROW FIVE
+  {
+    "name": "Blank",
+    "access_rules": [
+      "blank_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Blank Active",
+        "item_count": 1
+      },
+      {
+        "name": "Blank Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Blank's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 113,
+        "y": 965
+      }
+    ]
+  },
+  {
+    "name": "Ignited Freddy",
+    "access_rules": [
+      "ignited_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Ignited Freddy Active",
+        "item_count": 1
+      },
+      {
+        "name": "Ignited Freddy Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Ignited Freddy's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 247,
+        "y": 965
+      }
+    ]
+  },
+  {
+    "name": "Archie",
+    "access_rules": [
+      "archie_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Archie Active",
+        "item_count": 1
+      },
+      {
+        "name": "Archie Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Archie's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 383,
+        "y": 965
+      }
+    ]
+  },
+  {
+    "name": "Bon",
+    "access_rules": [
+      "bon_key"
+    ],
+    "sections": [
+      {
+        "name": "Survive a Night with Bon Active",
+        "item_count": 1
+      },
+      {
+        "name": "Bon Jumpscare",
+        "item_count": 1,
+        "visibility_rules": [
+          //jumpscaresanity check
+          "deathenabled"
+        ]
+      },
+      {
+        "name": "View Bon's Gallery Entry",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "4LD_Animatronics_Available",
+        "x": 518,
+        "y": 965
+      }
+    ]
+  }
+    ]
+  }
+]

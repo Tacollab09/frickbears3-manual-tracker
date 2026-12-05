@@ -149,6 +149,214 @@
     "codes": "late_start_upgrade"
   },
   {
+    "name": "Flashcart",
+    "type": "toggle",
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/flashcart.png",
+    "codes": "flashcart_upgrade"
+  },
+  {
+    "name": "Midas Touch",
+    "type": "toggle",
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/midastouch.png",
+    "codes": "midas_touch_upgrade"
+  },
+  {
+    "name": "New Bulbs",
+    "type": "toggle",
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/new_bulbs.png",
+    "codes": "new_bulbs_upgrade"
+  },
+  {
+    "name": "Childrens Drawings (not sure why wolf put this in the items, doesnt do jack but alright)",
+    "type": "toggle",
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/childrensdrawings.png",
+    "codes": "childrens_drawings_upgrade"
+  },
+  {
+    "name": "Block 1",
+    "type": "toggle",
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/block1.png",
+    "codes": "block_1_upgrade"
+  },
+  {
+    "name": "R.A.S.C.",
+    "type": "toggle",
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/r.a.s.c..png",
+    "codes": "rasc_upgrade"
+  },
+  {
+    "name": "Crud-to-Cash",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/crudtocash.png",
+        "codes": "crudcash_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/crudtocash+.png",
+        "codes": "crudcash_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Elongator",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/Elongator.png",
+        "codes": "elongator_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/Elongator+.png",
+        "codes": "elongator_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "FredTV",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/fredtv.png",
+        "codes": "fredtv_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/fredtv+.png",
+        "codes": "fredtv_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Improved Insulation",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/improvedinsulation.png",
+        "codes": "improved_insulation_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/improvedinsulation+.png",
+        "codes": "improved_insulation_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Lockdown Protocol",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/lockdown.png",
+        "codes": "lockdown_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/lockdown+.png",
+        "codes": "lockdown_plus_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/lockdown++.png",
+        "codes": "lockdown_plus_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Mini Reaper",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/mini_reaper.png",
+        "codes": "mini_reaper_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/mini_reaper+.png",
+        "codes": "mini_reaper_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Supply Closet",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/supplycloset.png",
+        "codes": "supplycloset_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/supplycloset+.png",
+        "codes": "supplycloset_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Surround Sound",
+    "type": "progressive",
+    "allow_disabled": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/surroundsound.png",
+        "codes": "surroundsound_upgrade",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/base.png",
+        "img_mods": "overlay|images/items/surroundsound+.png",
+        "codes": "surroundsound_plus_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
     "name": "Overstock",
     "type": "progressive",
     "allow_disabled": true,

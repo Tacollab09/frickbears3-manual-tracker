@@ -4,8 +4,10 @@
 -- to reference an item use it's code
 -- here are the SM locations as an example: https://github.com/Cyb3RGER/sm_ap_tracker/blob/main/scripts/autotracking/location_mapping.lua
 BASE_SALVAGE_LOCATION_ID = 0
-BASE_SURVIVAL_LOCATION_ID = 65
-BASE_DEATH_LOCATION_ID = 152
+BASE_SURVIVIAL_LOCATION_ID = 67
+BASE_GALLERY_LOCATION_ID = 158
+BASE_DEATH_LOCATION_ID = 249
+BASE_CHALLENGE_LOCATION_ID = 322
 LOCATION_MAPPING = {
 
 	--NIGHT MAPPING CHECKS
@@ -22,7 +24,7 @@ LOCATION_MAPPING = {
 	[BASE_SALVAGE_LOCATION_ID + 00004] = { { "@FreddyFazbears/Withered Chica/Inspect Withered Chica", "toggle" } },
 	[BASE_SALVAGE_LOCATION_ID + 00005] = { { "@FreddyFazbears/Withered Foxy/Inspect Withered Foxy", "toggle" } },
 	[BASE_SALVAGE_LOCATION_ID + 00006] = { { "@FreddyFazbears/Golden Freddy/Inspect Golden Freddy", "toggle" } },
-	[BASE_SALVAGE_LOCATION_ID + 00007] = { { "@FreddyFazbears/Endo/Inspect Endo", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00007] = { { "@FreddyFazbears/Endoskeleton/Inspect Endoskeleton", "toggle" } },
 	[BASE_SALVAGE_LOCATION_ID + 00008] = { { "@FreddyFazbears/Chica's Feeding Frenzy/Collect Chica's Feeding Frenzy Arcade Board", "toggle" } },
 	[BASE_SALVAGE_LOCATION_ID + 00009] = { { "@FreddyFazbears/Chica's Feeding Frenzy/Collect Chica's Feeding Frenzy Present", "toggle" } },
 	[BASE_SALVAGE_LOCATION_ID + 00010] = { { "@FreddyFazbears/Puppet/Collect Freddy Mask", "toggle" } },
@@ -90,117 +92,217 @@ LOCATION_MAPPING = {
 
 	--SALVAGE 5
 	[BASE_SALVAGE_LOCATION_ID + 00054] = { { "night5compcheck", "toggle" }, 
-									{ "@Ending Checks/Slacker Ending (aka Night 5)/Survive Night 5 (Slacker Route Ending)", "toggle" }, 
-									{ "@Ending Checks/Ultimate Night 5/Survive Night 5", "toggle" },  },
-	[BASE_SALVAGE_LOCATION_ID + 00055] = { { "@circusbabyrentals/Lolbit/Inspect Lolbit :3", "toggle" } },
-	[BASE_SALVAGE_LOCATION_ID + 00056] = { { "@circusbabyrentals/Lolzhax/Inspect Lolzhax", "toggle" } },
-	[BASE_SALVAGE_LOCATION_ID + 00057] = { { "@circusbabyrentals/Funtime Freddy/Inspect Funtime Freddy", "toggle" } },
-	[BASE_SALVAGE_LOCATION_ID + 00058] = { { "@circusbabyrentals/Funtime Foxy/Inspect Funtime Foxy", "toggle" } },
-	[BASE_SALVAGE_LOCATION_ID + 00059] = { { "@circusbabyrentals/Ballora/Inspect Ballora", "toggle" } },
-	[BASE_SALVAGE_LOCATION_ID + 00060] = { { "@circusbabyrentals/Circus Baby/Inspect Circus Baby", "toggle" } },
+									{ "@Ending Checks/Ultimate Night 5/Survive Night 5", "toggle" }, 
+									{ "@Ending Checks/Night 5/Survive Night 5", "toggle" }, },
+	[BASE_SALVAGE_LOCATION_ID + 00055] = { { "@circusbabyrentals/Circus Sorter/Collect Circus Sorter Arcade Board", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00056] = { { "@circusbabyrentals/Circus Sorter/Collect Circus Sorter Present", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00057] = { { "@circusbabyrentals/Lolbit/Inspect Lolbit :3", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00058] = { { "@circusbabyrentals/Lolzhax/Inspect Lolzhax", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00059] = { { "@circusbabyrentals/Funtime Freddy/Inspect Funtime Freddy", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00060] = { { "@circusbabyrentals/Funtime Foxy/Inspect Funtime Foxy", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00061] = { { "@circusbabyrentals/Ballora/Inspect Ballora", "toggle" } },
+	[BASE_SALVAGE_LOCATION_ID + 00062] = { { "@circusbabyrentals/Circus Baby/Inspect Circus Baby", "toggle" } },
 
 	-- ENDING CHECKS
-	[00062] = { { "@Ending Checks/Evil Ending (Not a Check)/Evil Route Ending", "toggle" },  },
-	[00063] = { { "@Ending Checks/Money Ending (Not a Check)/Money Route Ending", "toggle" },  },
-	[00064] = { { "@Ending Checks/Good Ending (Not a Check)/Good Route Ending", "toggle" },  },
-	[00065] = { { "@Ending Checks/Ultimate Ending (Not a Check)/Ultimate Route Ending", "toggle" }, },
+	[00063]	= { { "@Ending Checks/Slacker Ending/Slacker Route Ending", "toggle" } },
+	[00064] = { { "@Ending Checks/Evil Ending (Not a Check)/Evil Route Ending", "toggle" },  },
+	[00065] = { { "@Ending Checks/Money Ending (Not a Check)/Money Route Ending", "toggle" },  },
+	[00066] = { { "@Ending Checks/Good Ending (Not a Check)/Good Route Ending", "toggle" },  },
+	[00067] = { { "@Ending Checks/Ultimate Ending (Not a Check)/Ultimate Route Ending", "toggle" }, },
 
 	-- ANIM SURVIVAL CHECKS
-	[BASE_SURVIVAL_LOCATION_ID + 1] = { { "@Animatronic Checks/Freddy/Survive a Night with Freddy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 2] = { { "@Animatronic Checks/Bonnie/Survive a Night with Bonnie Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 3] = { { "@Animatronic Checks/Chica/Survive a Night with Chica Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 4] = { { "@Animatronic Checks/Foxy/Survive a Night with Foxy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 5] = { { "@Animatronic Checks/Golden Freddy/Survive a Night with Golden Freddy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 6] = { { "@Animatronic Checks/Endo/Survive a Night with Endo Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 7] = { { "@Animatronic Checks/Withered Freddy/Survive a Night with Withered Freddy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 8] = { { "@Animatronic Checks/Withered Bonnie/Survive a Night with Withered Bonnie Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 9] = { { "@Animatronic Checks/Withered Chica/Survive a Night with Withered Chica Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 10] = { { "@Animatronic Checks/Withered Foxy/Survive a Night with Withered Foxy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 11] = { { "@Animatronic Checks/Toy Freddy/Survive a Night with Toy Freddy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 12] = { { "@Animatronic Checks/Toy Bonnie/Survive a Night with Toy Bonnie Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 13] = { { "@Animatronic Checks/Toy Chica/Survive a Night with Toy Chica Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 14] = { { "@Animatronic Checks/Mangle/Survive a Night with Mangle Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 15] = { { "@Animatronic Checks/Puppet/Survive a Night with Puppet Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 16] = { { "@Animatronic Checks/BB/Survive a Night with BB Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 17] = { { "@Animatronic Checks/JJ/Survive a Night with JJ Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 18] = { { "@Animatronic Checks/Shadow Freddy/Survive a Night with Shadow Freddy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 19] = { { "@Animatronic Checks/RWQFSFASXC/Survive a Night with RWQFSFASXC Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 20] = { { "@Animatronic Checks/The Phantoms/Survive a Night with The Phantoms Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 21] = { { "@Animatronic Checks/Springtrap/Survive a Night with Springtrap Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 22] = { { "@Animatronic Checks/Plushtrap/Survive a Night with Plushtrap Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 23] = { { "@Animatronic Checks/Nightmare Fredbear/Survive a Night with Nightmare Fredbear Active", "toggle" } },
-	--24, jack-o-bonnie filler line
-	--25, jack-o-chica filler line
-	--26, nightmare_mangle filler line
-	[BASE_SURVIVAL_LOCATION_ID + 27] = { { "@Animatronic Checks/Nightmare BB/Survive a Night with Nightmare BB Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 28] = { { "@Animatronic Checks/Nightmarionne/Survive a Night with Nightmarionne Active", "toggle" } },
-	--29, deedee filler line
-	--30, chicas_magic_rainbow filler line
-	[BASE_SURVIVAL_LOCATION_ID + 31] = { { "@Animatronic Checks/Circus Baby/Survive a Night with Circus Baby Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 32] = { { "@Animatronic Checks/Funtime Freddy/Survive a Night with Funtime Freddy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 33] = { { "@Animatronic Checks/Funtime Foxy/Survive a Night with Funtime Foxy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 34] = { { "@Animatronic Checks/Ballora/Survive a Night with Ballora Active", "toggle" } },
-	--35, ennard filler line
-	--36, vlad_and_clara filler line
-	--37, yenndo filler line
-	--38, bonnet filler line
-	[BASE_SURVIVAL_LOCATION_ID + 39] = { { "@Animatronic Checks/Lolbit :3/Survive a Night with Lolbit Active", "toggle" } },
-	--40, electrobab filler line
-	[BASE_SURVIVAL_LOCATION_ID + 41] = { { "@Animatronic Checks/Helpy/Survive a Night with Helpy Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 42] = { { "@Animatronic Checks/Molten Freddy/Survive a Night with Molten Freddy Active", "toggle" } },
-	--43, scraptrap filler line - "complete my afton tasks"
-	[BASE_SURVIVAL_LOCATION_ID + 44] = { { "@Animatronic Checks/Scrap Baby/Survive a Night with Scrap Baby Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 45] = { { "@Animatronic Checks/Lefty/Survive a Night with Lefty Active", "toggle" } },
-	--46, happy_frog filler line - "hello again dry"
-	[BASE_SURVIVAL_LOCATION_ID + 47] = { { "@Animatronic Checks/Mr. Hippo/Survive a Night with Mr. Hippo Active", "toggle" } },
-	--48, pigpatch filler line
-	--49, neddbear filler line
-	--50, orville filler line
-	--51, trash_gang filler line
-	--52, mr._hugs filler line
-	[BASE_SURVIVAL_LOCATION_ID + 53] = { { "@Animatronic Checks/Music Man/Survive a Night with Music Man Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 54] = { { "@Animatronic Checks/Malhare/Survive a Night with Malhare Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 55] = { { "@Animatronic Checks/Dreadbear/Survive a Night with Dreadbear Active", "toggle" } },
-	--56, grimm_foxy filler line
-	--57, glamrock_freddy filler line - "MR. HIPPO IS A GOD DAMN NATIONAL TREASURE YOU LITTLE BRAT"
-	--58, roxanne_wolf filler line
-	--59, montgomery_gator filler line
-	--60, glamrock_chica filler line - "ourghh chica"
-	--61, sun_and_moon filler line
-	--62, M.X.E.S. filler line
-	--63, the_mimic filler line - "there is a caar"
-	--64, jackie filler line
-	--65, big_top filler line
-	--66, captain_cobalt filler line - "genuinly i think the first thing people are going to do once they get 4LD skins is make this captain clark from the backrooms"
-	--67, white_tiger filler line
-	--68, sleepy_moon filler line
-	--69, security filler line
-	[BASE_SURVIVAL_LOCATION_ID + 70] = { { "@Animatronic Checks/LolzHax/Survive a Night with Lolzhax Active", "toggle" } },
-	--71, freddy_frostbear filler line - "sopping wet freddy"
-	[BASE_SURVIVAL_LOCATION_ID + 72] = { { "@Animatronic Checks/Twisted Wolf/Survive a Night with Twisted Wolf Active", "toggle" } },
-	--73, springbonnie? filler line
-	--74, very_important_pig filler line
-	--75, the_reagent filler line
-	[BASE_SURVIVAL_LOCATION_ID + 76] = { { "@Animatronic Checks/Candy/Survive a Night with Candy Active", "toggle" } },
-	--77, blank filler line
-	--78, ignited_freddy filler line
-	[BASE_SURVIVAL_LOCATION_ID + 79] = { { "@Animatronic Checks/Popgoes/Survive a Night with Popgoes Active", "toggle" } },
-	--80, archie filler line - "fuckin, idk, archie-pelago or some shit"
-	--81, doofas filler line
-	[BASE_SURVIVAL_LOCATION_ID + 82] = { { "@Animatronic Checks/Coffee/Survive a Night with Coffee Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 83] = { { "@Animatronic Checks/Animdude/Survive a Night with Animdude Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 84] = { { "@Animatronic Checks/Chipper/Survive a Night with Chipper Active", "toggle" } },
-	[BASE_SURVIVAL_LOCATION_ID + 85] = { { "@Animatronic Checks/Sparky/Survive a Night with Sparky Active", "toggle" } },
-	--86, bon filler line
-	[BASE_SURVIVAL_LOCATION_ID + 87] = { { "@Animatronic Checks/Rodney 'Ever get Kneecapped by a Bird before?' Redbird/Survive a Night with Rodney Active", "toggle" } },
-	
+	[BASE_SURVIVIAL_LOCATION_ID + 1] = { { "@Animatronic Checks/Freddy/Survive a Night with Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 2] = { { "@Animatronic Checks/Bonnie/Survive a Night with Bonnie Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 3] = { { "@Animatronic Checks/Chica/Survive a Night with Chica Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 4] = { { "@Animatronic Checks/Foxy/Survive a Night with Foxy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 5] = { { "@Animatronic Checks/Golden Freddy/Survive a Night with Golden Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 6] = { { "@Animatronic Checks/Endoskeleton/Survive a Night with Endoskeleton Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 7] = { { "@Animatronic Checks/Withered Freddy/Survive a Night with Withered Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 8] = { { "@Animatronic Checks/Withered Bonnie/Survive a Night with Withered Bonnie Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 9] = { { "@Animatronic Checks/Withered Chica/Survive a Night with Withered Chica Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 10] = { { "@Animatronic Checks/Withered Foxy/Survive a Night with Withered Foxy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 11] = { { "@Animatronic Checks/Toy Freddy/Survive a Night with Toy Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 12] = { { "@Animatronic Checks/Toy Bonnie/Survive a Night with Toy Bonnie Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 13] = { { "@Animatronic Checks/Toy Chica/Survive a Night with Toy Chica Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 14] = { { "@Animatronic Checks/Mangle/Survive a Night with Mangle Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 15] = { { "@Animatronic Checks/Puppet/Survive a Night with Puppet Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 16] = { { "@Animatronic Checks/BB/Survive a Night with BB Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 17] = { { "@Animatronic Checks/JJ/Survive a Night with JJ Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 18] = { { "@Animatronic Checks/Shadow Freddy/Survive a Night with Shadow Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 19] = { { "@Animatronic Checks/RWQFSFASXC/Survive a Night with RWQFSFASXC Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 20] = { { "@Animatronic Checks/The Phantoms/Survive a Night with The Phantoms Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 21] = { { "@Animatronic Checks/Springtrap/Survive a Night with Springtrap Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 22] = { { "@Animatronic Checks/Plushtrap/Survive a Night with Plushtrap Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 23] = { { "@Animatronic Checks/Nightmare Fredbear/Survive a Night with Nightmare Fredbear Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 24] = { { "@4 Layers Down Animatronic Checks/Jack-O-Bonnie/Survive a Night with Jack-O-Bonnie Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 25] = { { "@4 Layers Down Animatronic Checks/Jack-O-Chica/Survive a Night with Jack-O-Chica Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 26] = { { "@4 Layers Down Animatronic Checks/Nightmare Mangle/Survive a Night with Nightmare Mangle Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 27] = { { "@Animatronic Checks/Nightmare BB/Survive a Night with Nightmare BB Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 28] = { { "@Animatronic Checks/Nightmarionne/Survive a Night with Nightmarionne Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 29] = { { "@4 Layers Down Animatronic Checks/Security/Survive a Night with Security Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 30] = { { "@4 Layers Down Animatronic Checks/Endoplush/Survive a Night with Endoplush Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 35] = { { "@4 Layers Down Animatronic Checks/Deedee/Survive a Night with Deedee Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 32] = { { "@Animatronic Checks/Lolbit :3/Survive a Night with Lolbit Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 33] = { { "@4 Layers Down Animatronic Checks/Foxy.EXE/Survive a Night with Foxy.EXE Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 34] = { { "@4 Layers Down Animatronic Checks/Chica's Magic Rainbow/Survive a Night with Chica's Magic Rainbow Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 35] = { { "@Animatronic Checks/Circus Baby/Survive a Night with Circus Baby Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 36] = { { "@Animatronic Checks/Funtime Freddy/Survive a Night with Funtime Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 37] = { { "@Animatronic Checks/Funtime Foxy/Survive a Night with Funtime Foxy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 38] = { { "@Animatronic Checks/Ballora/Survive a Night with Ballora Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 39] = { { "@4 Layers Down Animatronic Checks/Ennard/Survive a Night with Ennard Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 40] = { { "@4 Layers Down Animatronic Checks/Vlad & Clara/Survive a Night with Vlad & Clara Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 41] = { { "@4 Layers Down Animatronic Checks/Yenndo/Survive a Night with Yenndo Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 42] = { { "@4 Layers Down Animatronic Checks/Bonnet/Survive a Night with Bonnet Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 43] = { { "@4 Layers Down Animatronic Checks/Electrobab/Survive a Night with Electrobab Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 44] = { { "@Animatronic Checks/Helpy/Survive a Night with Helpy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 45] = { { "@Animatronic Checks/Molten Freddy/Survive a Night with Molten Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 46] = { { "@4 Layers Down Animatronic Checks/Scraptrap/Survive a Night with Scraptrap Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 47] = { { "@Animatronic Checks/Scrap Baby/Survive a Night with Scrap Baby Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 48] = { { "@Animatronic Checks/Lefty/Survive a Night with Lefty Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 49] = { { "@4 Layers Down Animatronic Checks/Trash & The Gang/Survive a Night with Trash & The Gang Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 50] = { { "@4 Layers Down Animatronic Checks/Mr. Hugs/Survive a Night with Mr. Hugs Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 51] = { { "@4 Layers Down Animatronic Checks/Happy Frog/Survive a Night with Happy Frog Active", "toggle" } }, -- "hello again dry"
+	[BASE_SURVIVIAL_LOCATION_ID + 52] = { { "@Animatronic Checks/Mr. Hippo/Survive a Night with Mr. Hippo Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 53] = { { "@4 Layers Down Animatronic Checks/Pigpatch/Survive a Night with Pigpatch Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 54] = { { "@4 Layers Down Animatronic Checks/Neddbear/Survive a Night with Neddbear Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 55] = { { "@4 Layers Down Animatronic Checks/Orville/Survive a Night with Orville Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 56] = { { "@Animatronic Checks/Music Man/Survive a Night with Music Man Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 57] = { { "@Animatronic Checks/Malhare/Survive a Night with Malhare Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 58] = { { "@Animatronic Checks/Dreadbear/Survive a Night with Dreadbear Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 59] = { { "@4 Layers Down Animatronic Checks/Grimm Foxy/Survive a Night with Grimm Foxy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 60] = { { "@Animatronic Checks/LolzHax/Survive a Night with Lolzhax Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 61] = { { "@4 Layers Down Animatronic Checks/Freddy Frostbear/Survive a Night with Freddy Frostbear Active", "toggle" } }, -- "sopping wet freddy"
+	[BASE_SURVIVIAL_LOCATION_ID + 62] = { { "@4 Layers Down Animatronic Checks/Glamrock Freddy/Survive a Night with Glamrock Freddy Active", "toggle" } }, -- "MR. HIPPO IS A GOD DAMN NATIONAL TREASURE YOU LITTLE BRAT"
+	[BASE_SURVIVIAL_LOCATION_ID + 63] = { { "@4 Layers Down Animatronic Checks/Roxanne Wolf/Survive a Night with Roxanne Wolf Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 64] = { { "@4 Layers Down Animatronic Checks/Montgomery Gator/Survive a Night with Montgomery Gator Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 65] = { { "@4 Layers Down Animatronic Checks/Glamrock Chica/Survive a Night with Glamrock Chica Active", "toggle" } }, -- "ourghh chica"
+	[BASE_SURVIVIAL_LOCATION_ID + 66] = { { "@4 Layers Down Animatronic Checks/Sun & Moon/Survive a Night with Sun & Moon Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 67] = { { "@4 Layers Down Animatronic Checks/DJ Music Man/Survive a Night with DJ Music Man Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 68] = { { "@4 Layers Down Animatronic Checks/M.X.E.S./Survive a Night with M.X.E.S. Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 69] = { { "@4 Layers Down Animatronic Checks/The Mimic/Survive a Night with The Mimic Active", "toggle" } }, -- "there is a caar"
+	[BASE_SURVIVIAL_LOCATION_ID + 70] = { { "@4 Layers Down Animatronic Checks/Jackie/Survive a Night with Jackie Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 71] = { { "@4 Layers Down Animatronic Checks/Big Top/Survive a Night with Big Top Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 72] = { { "@4 Layers Down Animatronic Checks/Captain Cobalt/Survive a Night with Captain Cobalt Active", "toggle" } }, -- "genuinly i think the first thing people are going to do once they get 4LD skins is make this captain clark from the backrooms" "update, im wrong"
+	[BASE_SURVIVIAL_LOCATION_ID + 73] = { { "@4 Layers Down Animatronic Checks/White Tiger/Survive a Night with White Tiger Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 74] = { { "@4 Layers Down Animatronic Checks/Sleepy Moon/Survive a Night with Sleepy Moon Active", "toggle" } },	
+	[BASE_SURVIVIAL_LOCATION_ID + 75] = { { "@Animatronic Checks/Twisted Wolf/Survive a Night with Twisted Wolf Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 76] = { { "@4 Layers Down Animatronic Checks/Very Important Pig/Survive a Night with V.I.P. Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 77] = { { "@4 Layers Down Animatronic Checks/Ralph/Survive a Night with Ralph Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 78] = { { "@4 Layers Down Animatronic Checks/Springbonnie?/Survive a Night with Springbonnie? Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 79] = { { "@4 Layers Down Animatronic Checks/The Reagent/Survive a Night with The Reagent Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 80] = { { "@Animatronic Checks/Sparky/Survive a Night with Sparky Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 81] = { { "@4 Layers Down Animatronic Checks/Doofas/Survive a Night with Doofas Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 82] = { { "@Animatronic Checks/Coffee/Survive a Night with Coffee Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 83] = { { "@Animatronic Checks/Animdude/Survive a Night with Animdude Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 84] = { { "@Animatronic Checks/Chipper/Survive a Night with Chipper Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 85] = { { "@Animatronic Checks/Candy/Survive a Night with Candy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 86] = { { "@4 Layers Down Animatronic Checks/Blank/Survive a Night with Blank Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 87] = { { "@4 Layers Down Animatronic Checks/Ignited Freddy/Survive a Night with Ignited Freddy Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 88] = { { "@Animatronic Checks/Popgoes/Survive a Night with Popgoes Active", "toggle" } }, -- POPGOES
+	[BASE_SURVIVIAL_LOCATION_ID + 89] = { { "@4 Layers Down Animatronic Checks/Archie/Survive a Night with Archie Active", "toggle" } }, -- "fuckin, idk, archie-pelago or some shit"
+	[BASE_SURVIVIAL_LOCATION_ID + 90] = { { "@4 Layers Down Animatronic Checks/Bon/Survive a Night with Bon Active", "toggle" } },
+	[BASE_SURVIVIAL_LOCATION_ID + 91] = { { "@Animatronic Checks/Rodney 'Ever get Kneecapped by a Bird before?' Redbird/Survive a Night with Rodney Active", "toggle" } },
+
+	-- GALLERY CHECKS
+	[BASE_GALLERY_LOCATION_ID + 1] = { { "@Animatronic Checks/Freddy/View Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 2] = { { "@Animatronic Checks/Bonnie/View Bonnie's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 3] = { { "@Animatronic Checks/Chica/View Chica's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 4] = { { "@Animatronic Checks/Foxy/View Foxy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 5] = { { "@Animatronic Checks/Golden Freddy/View Golden Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 6] = { { "@Animatronic Checks/Endoskeleton/View Endoskeleton's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 7] = { { "@Animatronic Checks/Withered Freddy/View Withered Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 8] = { { "@Animatronic Checks/Withered Bonnie/View Withered Bonnie's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 9] = { { "@Animatronic Checks/Withered Chica/View Withered Chica's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 10] = { { "@Animatronic Checks/Withered Foxy/View Withered Foxy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 11] = { { "@Animatronic Checks/Toy Freddy/View Toy Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 12] = { { "@Animatronic Checks/Toy Bonnie/View Toy Bonnie's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 13] = { { "@Animatronic Checks/Toy Chica/View Toy Chica's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 14] = { { "@Animatronic Checks/Mangle/View Mangle's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 15] = { { "@Animatronic Checks/Puppet/View Puppet's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 16] = { { "@Animatronic Checks/BB/View BB's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 17] = { { "@Animatronic Checks/JJ/View JJ's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 18] = { { "@Animatronic Checks/Shadow Freddy/View Shadow Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 19] = { { "@Animatronic Checks/RWQFSFASXC/View RWQFSFASXC's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 20] = { { "@Animatronic Checks/The Phantoms/View The Phantom's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 21] = { { "@Animatronic Checks/Springtrap/View Springtrap's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 22] = { { "@Animatronic Checks/Plushtrap/View Plushtrap's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 23] = { { "@Animatronic Checks/Nightmare Fredbear/View Nightmare Fredbear's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 24] = { { "@4 Layers Down Animatronic Checks/Jack-O-Bonnie/View Jack-O-Bonnie's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 25] = { { "@4 Layers Down Animatronic Checks/Jack-O-Chica/View Jack-O-Chica's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 26] = { { "@4 Layers Down Animatronic Checks/Nightmare Mangle/View Nightmare Mangle's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 27] = { { "@Animatronic Checks/Nightmare BB/View Nightmare BB's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 28] = { { "@Animatronic Checks/Nightmarionne/View Nightmarionne's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 29] = { { "@4 Layers Down Animatronic Checks/Security/View Security's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 30] = { { "@4 Layers Down Animatronic Checks/Endoplush/View Endoplush's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 35] = { { "@4 Layers Down Animatronic Checks/Deedee/View Deedee's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 32] = { { "@Animatronic Checks/Lolbit :3/View Lolbit's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 33] = { { "@4 Layers Down Animatronic Checks/Foxy.EXE/View Foxy.EXE's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 34] = { { "@4 Layers Down Animatronic Checks/Chica's Magic Rainbow/View Chica's Magic Rainbow's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 35] = { { "@Animatronic Checks/Circus Baby/View Circus Baby's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 36] = { { "@Animatronic Checks/Funtime Freddy/View Funtime Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 37] = { { "@Animatronic Checks/Funtime Foxy/View Funtime Foxy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 38] = { { "@Animatronic Checks/Ballora/View Ballora's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 39] = { { "@4 Layers Down Animatronic Checks/Ennard/View Ennard's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 40] = { { "@4 Layers Down Animatronic Checks/Vlad & Clara/View Vlad & Clara's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 41] = { { "@4 Layers Down Animatronic Checks/Yenndo/View Yenndo's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 42] = { { "@4 Layers Down Animatronic Checks/Bonnet/View Bonnet's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 43] = { { "@4 Layers Down Animatronic Checks/Electrobab/View Electrobab's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 44] = { { "@Animatronic Checks/Helpy/View Helpy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 45] = { { "@Animatronic Checks/Molten Freddy/View Molten Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 46] = { { "@4 Layers Down Animatronic Checks/Scraptrap/View Scraptrap's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 47] = { { "@Animatronic Checks/Scrap Baby/View Scrap Baby's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 48] = { { "@Animatronic Checks/Lefty/View Lefty's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 49] = { { "@4 Layers Down Animatronic Checks/Trash & The Gang/View Trash & The Gang's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 50] = { { "@4 Layers Down Animatronic Checks/Mr. Hugs/View Mr. Hug's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 51] = { { "@4 Layers Down Animatronic Checks/Happy Frog/View Happy Frog's Gallery Entry", "toggle" } }, -- "hello again dry"
+	[BASE_GALLERY_LOCATION_ID + 52] = { { "@Animatronic Checks/Mr. Hippo/View Mr. Hippo's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 53] = { { "@4 Layers Down Animatronic Checks/Pigpatch/View Pigpatch's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 54] = { { "@4 Layers Down Animatronic Checks/Neddbear/View Neddbear's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 55] = { { "@4 Layers Down Animatronic Checks/Orville/View Orville's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 56] = { { "@Animatronic Checks/Music Man/View Music Man's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 57] = { { "@Animatronic Checks/Malhare/View Malhare's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 58] = { { "@Animatronic Checks/Dreadbear/View Dreadbear's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 59] = { { "@4 Layers Down Animatronic Checks/Grimm Foxy/View Grimm Foxy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 60] = { { "@Animatronic Checks/LolzHax/View Lolzhax's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 61] = { { "@4 Layers Down Animatronic Checks/Freddy Frostbear/View Freddy Frostbear's Gallery Entry", "toggle" } }, -- "sopping wet freddy"
+	[BASE_GALLERY_LOCATION_ID + 62] = { { "@4 Layers Down Animatronic Checks/Glamrock Freddy/View Glamrock Freddy's Gallery Entry", "toggle" } }, -- "MR. HIPPO IS A GOD DAMN NATIONAL TREASURE YOU LITTLE BRAT"
+	[BASE_GALLERY_LOCATION_ID + 63] = { { "@4 Layers Down Animatronic Checks/Roxanne Wolf/View Roxanne Wolf's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 64] = { { "@4 Layers Down Animatronic Checks/Montgomery Gator/View Montgomery Gator's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 65] = { { "@4 Layers Down Animatronic Checks/Glamrock Chica/View Glamrock Chica's Gallery Entry", "toggle" } }, -- "ourghh chica"
+	[BASE_GALLERY_LOCATION_ID + 66] = { { "@4 Layers Down Animatronic Checks/Sun & Moon/View Sun & Moon's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 67] = { { "@4 Layers Down Animatronic Checks/DJ Music Man/View DJ Music Man's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 68] = { { "@4 Layers Down Animatronic Checks/M.X.E.S./View M.X.E.S.'s Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 69] = { { "@4 Layers Down Animatronic Checks/The Mimic/View The Mimic's Gallery Entry", "toggle" } }, -- "there is a caar"
+	[BASE_GALLERY_LOCATION_ID + 70] = { { "@4 Layers Down Animatronic Checks/Jackie/View Jackie's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 71] = { { "@4 Layers Down Animatronic Checks/Big Top/View Big Top's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 72] = { { "@4 Layers Down Animatronic Checks/Captain Cobalt/View Captain Cobalt's Gallery Entry", "toggle" } }, -- "genuinly i think the first thing people are going to do once they get 4LD skins is make this captain clark from the backrooms" "update, im wrong"
+	[BASE_GALLERY_LOCATION_ID + 73] = { { "@4 Layers Down Animatronic Checks/White Tiger/View White Tiger's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 74] = { { "@4 Layers Down Animatronic Checks/Sleepy Moon/View Sleepy Moon's Gallery Entry", "toggle" } },	
+	[BASE_GALLERY_LOCATION_ID + 75] = { { "@Animatronic Checks/Twisted Wolf/View Twisted Wolf's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 76] = { { "@4 Layers Down Animatronic Checks/Very Important Pig/View V.I.P.'s Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 77] = { { "@4 Layers Down Animatronic Checks/Ralph/View Ralph's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 78] = { { "@4 Layers Down Animatronic Checks/Springbonnie?/View Springbonnie?'s Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 79] = { { "@4 Layers Down Animatronic Checks/The Reagent/View The Reagent's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 80] = { { "@Animatronic Checks/Sparky/View Sparky's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 81] = { { "@4 Layers Down Animatronic Checks/Doofas/View Doofas's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 82] = { { "@Animatronic Checks/Coffee/View Coffee's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 83] = { { "@Animatronic Checks/Animdude/View Animdude's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 84] = { { "@Animatronic Checks/Chipper/View Chipper's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 85] = { { "@Animatronic Checks/Candy/View Candy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 86] = { { "@4 Layers Down Animatronic Checks/Blank/View Blank's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 87] = { { "@4 Layers Down Animatronic Checks/Ignited Freddy/View Ignited Freddy's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 88] = { { "@Animatronic Checks/Popgoes/View Popgoes's Gallery Entry", "toggle" } }, -- POPGOES
+	[BASE_GALLERY_LOCATION_ID + 89] = { { "@4 Layers Down Animatronic Checks/Archie/View Archie's Gallery Entry", "toggle" } }, -- "fuckin, idk, archie-pelago or some shit"
+	[BASE_GALLERY_LOCATION_ID + 90] = { { "@4 Layers Down Animatronic Checks/Bon/View Bon's Gallery Entry", "toggle" } },
+	[BASE_GALLERY_LOCATION_ID + 91] = { { "@Animatronic Checks/Rodney 'Ever get Kneecapped by a Bird before?' Redbird/View Rodney's Gallery Entry", "toggle" } },
+
 	-- JUMPSCARESANITY CHECKS
 	[BASE_DEATH_LOCATION_ID + 1] = { { "@Animatronic Checks/Freddy/Freddy Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 2] = { { "@Animatronic Checks/Bonnie/Bonnie Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 3] = { { "@Animatronic Checks/Chica/Chica Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 4] = { { "@Animatronic Checks/Foxy/Foxy Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 5] = { { "@Animatronic Checks/Golden Freddy/Golden Freddy Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 6] = { { "@Animatronic Checks/Endo/Endo Jumpscare", "toggle" } }, 
+	[BASE_DEATH_LOCATION_ID + 6] = { { "@Animatronic Checks/Endoskeleton/Endoskeleton Jumpscare", "toggle" } }, 
 	[BASE_DEATH_LOCATION_ID + 7] = { { "@Animatronic Checks/Withered Freddy/Withered Freddy Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 8] = { { "@Animatronic Checks/Withered Bonnie/Withered Bonnie Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 9] = { { "@Animatronic Checks/Withered Chica/Withered Chica Jumpscare", "toggle" } },
@@ -215,53 +317,90 @@ LOCATION_MAPPING = {
 	[BASE_DEATH_LOCATION_ID + 19] = { { "@Animatronic Checks/Springtrap/Springtrap Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 20] = { { "@Animatronic Checks/Plushtrap/Plushtrap Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 21] = { { "@Animatronic Checks/Nightmare Fredbear/Nightmare Fredbear Jumpscare", "toggle" } },
-	--22, jack-o-bonnie filler line
-	--23, jack-o-chica filler line
-	--24, nightmare_mangle filler line
+	[BASE_DEATH_LOCATION_ID + 22] = { { "@4 Layers Down Animatronic Checks/Jack-O-Bonnie/Jack-O-Bonnie Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 23] = { { "@4 Layers Down Animatronic Checks/Jack-O-Chica/Jack-O-Chica Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 24] = { { "@4 Layers Down Animatronic Checks/Nightmare Mangle/Nightmare Mangle Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 25] = { { "@Animatronic Checks/Nightmare BB/Nightmare BB Jumpscare", "toggle" } },
 	[BASE_DEATH_LOCATION_ID + 26] = { { "@Animatronic Checks/Nightmarionne/Nightmarionne Jumpscare", "toggle" } },
-	--27, deedee filler line
-	[BASE_DEATH_LOCATION_ID + 28] = { { "@Animatronic Checks/Circus Baby/Circus Baby Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 29] = { { "@Animatronic Checks/Funtime Freddy/Funtime Freddy Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 30] = { { "@Animatronic Checks/Funtime Foxy/Funtime Foxy Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 31] = { { "@Animatronic Checks/Ballora/Ballora Jumpscare", "toggle" } },
-	--32, ennard filler line
-	--33, yenndo filler line
-	[BASE_DEATH_LOCATION_ID + 34] = { { "@Animatronic Checks/Molten Freddy/Molten Freddy Jumpscare", "toggle" } },
-	--35, scraptrap filler line - "complete my afton tasks"
-	[BASE_DEATH_LOCATION_ID + 36] = { { "@Animatronic Checks/Scrap Baby/Scrap Baby Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 37] = { { "@Animatronic Checks/Lefty/Lefty Jumpscare", "toggle" } },
-	--38, happy_frog filler line - "hello again dry"
-	--39, pigpatch filler line
-	--40, neddbear filler line
-	--41, orville filler line
-	--42, mr._hugs filler line
-	[BASE_DEATH_LOCATION_ID + 43] = { { "@Animatronic Checks/Dreadbear/Dreadbear Jumpscare", "toggle" } },
-	--44, grimm_foxy filler line
-	--45, glamrock_freddy filler line - "MR. HIPPO IS A GOD DAMN NATIONAL TREASURE YOU LITTLE BRAT"
-	--46, roxanne_wolf filler line
-	--47, montgomery_gator filler line
-	--48, glamrock_chica filler line - "ourghh chica"
-	--49, sun_and_moon filler line
-	--50, M.X.E.S. filler line
-	--51, the_mimic filler line - "there is a caar"
-	--52, jackie filler line
-	--53, big_top filler line
-	--54, captain_cobalt filler line - "genuinly i think the first thing people are going to do once they get 4LD skins is make this captain clark from the backrooms"
-	--55, security filler line
-	[BASE_DEATH_LOCATION_ID + 56] = { { "@Animatronic Checks/Twisted Wolf/Twisted Wolf Jumpscare", "toggle" } },
-	--57, springbonnie? filler line
-	--58, very_important_pig filler line
-	--59, the_reagent filler line
-	[BASE_DEATH_LOCATION_ID + 60] = { { "@Animatronic Checks/Candy/Candy Jumpscare", "toggle" } },
-	--61, blank filler line
-	--62, ignited_freddy filler line
-	[BASE_DEATH_LOCATION_ID + 63] = { { "@Animatronic Checks/Popgoes/Popgoes Jumpscare", "toggle" } },
-	--64, archie filler line - "fuckin, idk, archie-pelago or some shit"
-	[BASE_DEATH_LOCATION_ID + 65] = { { "@Animatronic Checks/Animdude/Animdude Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 66] = { { "@Animatronic Checks/Chipper/Chipper Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 67] = { { "@Animatronic Checks/Sparky/Sparky Jumpscare", "toggle" } },
-	--68, bon filler line
-	[BASE_DEATH_LOCATION_ID + 69] = { { "@Animatronic Checks/Funtime Chica/Funtime Chica Jumpscare", "toggle" } },
-	[BASE_DEATH_LOCATION_ID + 70] = { { "@Animatronic Checks/Felix/Felix Jumpscare", "toggle" }, },
+	[BASE_DEATH_LOCATION_ID + 27] = { { "@4 Layers Down Animatronic Checks/Security/Security Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 28] = { { "@4 Layers Down Animatronic Checks/Deedee/Deedee Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 29] = { { "@4 Layers Down Animatronic Checks/Foxy.EXE/Foxy.EXE Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 30] = { { "@Animatronic Checks/Circus Baby/Circus Baby Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 31] = { { "@Animatronic Checks/Funtime Freddy/Funtime Freddy Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 32] = { { "@Animatronic Checks/Funtime Foxy/Funtime Foxy Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 33] = { { "@Animatronic Checks/Ballora/Ballora Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 34] = { { "@4 Layers Down Animatronic Checks/Ennard/Ennard Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 35] = { { "@4 Layers Down Animatronic Checks/Yenndo/Yenndo Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 36] = { { "@Animatronic Checks/Molten Freddy/Molten Freddy Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 37] = { { "@4 Layers Down Animatronic Checks/Scraptrap/Scraptrap Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 38] = { { "@Animatronic Checks/Scrap Baby/Scrap Baby Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 39] = { { "@Animatronic Checks/Lefty/Lefty Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 40] = { { "@4 Layers Down Animatronic Checks/Mr. Hugs/Mr. Hugs Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 41] = { { "@4 Layers Down Animatronic Checks/Happy Frog/Happy Frog Jumpscare", "toggle" } }, -- "hello again dry"
+	[BASE_DEATH_LOCATION_ID + 42] = { { "@4 Layers Down Animatronic Checks/Pigpatch/Pigpatch Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 43] = { { "@4 Layers Down Animatronic Checks/Neddbear/Neddbear Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 44] = { { "@4 Layers Down Animatronic Checks/Orville/Orville Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 45] = { { "@Animatronic Checks/Dreadbear/Dreadbear Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 46] = { { "@4 Layers Down Animatronic Checks/Grimm Foxy/Grimm Foxy Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 47] = { { "@4 Layers Down Animatronic Checks/Glamrock Freddy/Glamrock Freddy Jumpscare", "toggle" } }, -- "MR. HIPPO IS A GOD DAMN NATIONAL TREASURE YOU LITTLE BRAT"
+	[BASE_DEATH_LOCATION_ID + 48] = { { "@4 Layers Down Animatronic Checks/Roxanne Wolf/Roxanne Wolf Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 49] = { { "@4 Layers Down Animatronic Checks/Montgomery Gator/Montgomery Gator Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 50] = { { "@4 Layers Down Animatronic Checks/Glamrock Chica/Glamrock Chica Jumpscare", "toggle" } }, -- "ourghh chica"
+	[BASE_DEATH_LOCATION_ID + 51] = { { "@4 Layers Down Animatronic Checks/Sun & Moon/Sun & Moon Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 52] = { { "@4 Layers Down Animatronic Checks/DJ Music Man/DJ Music Man Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 53] = { { "@4 Layers Down Animatronic Checks/M.X.E.S./M.X.E.S. Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 54] = { { "@4 Layers Down Animatronic Checks/The Mimic/The Mimic Jumpscare", "toggle" } }, -- "there is a caar"
+	[BASE_DEATH_LOCATION_ID + 55] = { { "@4 Layers Down Animatronic Checks/Jackie/Jackie Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 56] = { { "@4 Layers Down Animatronic Checks/Big Top/Big Top Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 57] = { { "@4 Layers Down Animatronic Checks/Captain Cobalt/Captain Cobalt Jumpscare", "toggle" } }, -- "genuinly i think the first thing people are going to do once they get 4LD skins is make this captain clark from the backrooms"
+	[BASE_DEATH_LOCATION_ID + 58] = { { "@Animatronic Checks/Twisted Wolf/Twisted Wolf Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 59] = { { "@4 Layers Down Animatronic Checks/Very Important Pig/V.I.P. Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 60] = { { "@4 Layers Down Animatronic Checks/Ralph/Ralph Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 61] = { { "@4 Layers Down Animatronic Checks/Springbonnie?/Springbonnie? Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 62] = { { "@4 Layers Down Animatronic Checks/The Reagent/The Reagent Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 63] = { { "@Animatronic Checks/Sparky/Sparky Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 64] = { { "@Animatronic Checks/Animdude/Animdude Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 65] = { { "@Animatronic Checks/Chipper/Chipper Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 66] = { { "@Animatronic Checks/Candy/Candy Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 67] = { { "@4 Layers Down Animatronic Checks/Blank/Blank Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 68] = { { "@4 Layers Down Animatronic Checks/Ignited Freddy/Ignited Freddy Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 69] = { { "@Animatronic Checks/Popgoes/Popgoes Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 70] = { { "@4 Layers Down Animatronic Checks/Archie/Archie Jumpscare", "toggle" } }, -- "fuckin, idk, archie-pelago or some shit"
+	[BASE_DEATH_LOCATION_ID + 71] = { { "@4 Layers Down Animatronic Checks/Bon/Bon Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 72] = { { "@Animatronic Checks/Funtime Chica/Funtime Chica Jumpscare", "toggle" } },
+	[BASE_DEATH_LOCATION_ID + 73] = { { "@Animatronic Checks/Felix/Felix Jumpscare", "toggle" }, },
+
+	-- CHALLENGE CHECKS
+	[BASE_CHALLENGE_LOCATION_ID + 1] = { { "@Standard Presets/Era of '87/Complete 'Era of '87' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 2] = { { "@Standard Presets/Rabbit Season/Complete 'Rabbit Season' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 3] = { { "@Standard Presets/Rabbit Season 2/Complete 'Rabbit Season 2' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 4] = { { "@Standard Presets/Window Watchers/Complete 'Window Watchers' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 5] = { { "@Standard Presets/Window Watchers 2/Complete 'Window Watchers 2' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 6] = { { "@Standard Presets/Ladies' Night/Complete 'Ladies' Night' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 7] = { { "@Standard Presets/Ladies' Night 2/Complete 'Ladies' Night 2' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 8] = { { "@Standard Presets/Back Attack/Complete 'Back Attack' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 9] = { { "@Standard Presets/Old Friends/Complete 'Old Friends' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 10] = { { "@Standard Presets/New Friends/Complete 'New Friends' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 11] = { { "@Standard Presets/Even a Bear!/Complete 'Even a Bear!' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 12] = { { "@Standard Presets/The Second Coming/Complete 'The Second Coming' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 13] = { { "@Special Presets/Withered Without You/Complete 'Withered Without You' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 14] = { { "@Special Presets/Blind Mode/Complete 'Blind Mode' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 15] = { { "@Special Presets/You Bring a Light?/Complete 'You Bring a Light?' Preset", "toggle" }, }, -- "nO"
+	[BASE_CHALLENGE_LOCATION_ID + 16] = { { "@Special Presets/Deafening/Complete 'Deafening' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 17] = { { "@Special Presets/What's On TV?/Complete 'What's On TV?' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 18] = { { "@Special Presets/Watchful Eye/Complete 'Watchful Eye' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 19] = { { "@Special Presets/Gaming Hard?/Complete 'Gaming Hard?' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 20] = { { "@Special Presets/Embodiment of Scarlet Rainbow/Complete 'Embodiment of Scarlet Rainbow' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 21] = { { "@Special Presets/Paddleball Panic/Complete 'Paddleball Panic' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 22] = { { "@Special Presets/Paddleball Panic X/Complete 'Paddleball Panic X' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 23] = { { "@Special Presets/The General's Challenge/Complete 'The General's Challenge' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 24] = { { "@Special Presets/Chipper's Revenge/Complete 'Chipper's Revenge' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 25] = { { "@Special Presets/Blank's Art School/Complete 'Blank's Art School' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 26] = { { "@Special Presets/Token Trouble/Complete 'Token Trouble' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 27] = { { "@Special Presets/Camera Whack-a-Mole/Complete 'Camera Whack-a-Mole' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 28] = { { "@Special Presets/Are You Smarter Than a Frog?/Complete 'Are You Smarter Than a Frog?' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 29] = { { "@Special Presets/Archie Armageddon/Complete 'Archie Armageddon' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 30] = { { "@Special Presets/Archie Armageddon 2/Complete 'Archie Armageddon 2' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 31] = { { "@Special Presets/Minute 2 Win It/Complete 'Minute 2 Win It' Preset", "toggle" }, },
+	[BASE_CHALLENGE_LOCATION_ID + 32] = { { "@Special Presets/The LolzHax Shuffle/Complete 'The LolzHax Shuffle' Preset", "toggle" }, },
 }

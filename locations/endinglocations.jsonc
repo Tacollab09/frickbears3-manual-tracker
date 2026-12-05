@@ -4,7 +4,7 @@
     "children": [
   //EVIL ENDING CHECKS
   {
-    "name": "Evil Ending (Not a check)",
+    "name": "Evil Ending (Not a Check)",
     "access_rules": [
       "easy, salv1numb1, salv2numb1, salv3numb1, salv4numb1, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, box_code, molten_freddy_key",
       "normal, salv1numb2, salv2numb2, salv3numb2, salv4numb2, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, box_code, molten_freddy_key",
@@ -118,7 +118,7 @@
   },
   //good checks
   {
-    "name": "Good Ending (Not a check)",
+    "name": "Good Ending (Not a Check)",
     "access_rules": [
       "easy, freddy_mask_key, bonnie_mask_key, chica_mask_key, foxy_mask_key, progressive_present4, salv1numb1, salv2numb1, salv3numb1, salv4numb1",
       "normal, freddy_mask_key, bonnie_mask_key, chica_mask_key, foxy_mask_key, progressive_present4, salv1numb2, salv2numb2, salv3numb2, salv4numb2",
@@ -232,7 +232,7 @@
     ]
   },
   {
-    "name": "Money Ending (Not a check)",
+    "name": "Money Ending (Not a Check)",
     "access_rules": [
       //read as: has the files
      "easy, salv1numb1, salv2numb1, salv3numb1, salv4numb1, salv5numb1, talbert_files",
@@ -345,8 +345,8 @@
     ]
   },
   {
-    "name": "Slacker Ending (aka Night 5)",
-    "visibility_rules": ["money", "slacker", "evil", "good"],
+    "name": "Slacker Ending",
+    "visibility_rules": ["slacker"],
     "access_rules": [
       //read as: finished night 4
       "easy, salv1numb1, salv2numb1, salv3numb1, salv4numb1",
@@ -356,7 +356,31 @@
     ],
     "sections": [
       {
-        "name": "Survive Night 5 (Slacker Route Ending)",
+        "name": "Slacker Route Ending",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Route_Progression",
+        "x": 984,
+        "y": 622
+      }
+    ]
+  },
+  {
+    "name": "Night 5",
+    "visibility_rules": ["money", "evil", "good"],
+    "access_rules": [
+      //read as: finished night 4
+      "easy, salv1numb1, salv2numb1, salv3numb1, salv4numb1",
+      "normal, salv1numb2, salv2numb2, salv3numb2, salv4numb2",
+      "hard, salv1numb3, salv2numb3, salv3numb3, salv4numb3",
+      "lunatic, salv1numb4, salv2numb4, salv3numb4, salv4numb4"
+    ],
+    "sections": [
+      {
+        "name": "Survive Night 5",
         "item_count": 1
       }
     ],
@@ -483,7 +507,7 @@
     ]
   },
   {
-    "name": "Ultimate Ending (Not a check)",
+    "name": "Ultimate Ending (Not a Check)",
     "access_rules": [
       //read as: has at least 2 progressive and 1 consumable
       "easy, salv1numb1, salv2numb1, salv3numb1, salv4numb1, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, box_code, molten_freddy_key, freddy_mask_key, bonnie_mask_key, chica_mask_key, foxy_mask_key, progressive_present4, talbert_files",

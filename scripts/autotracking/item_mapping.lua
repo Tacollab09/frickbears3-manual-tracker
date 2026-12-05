@@ -2,9 +2,9 @@
 -- first value is the code of the target item and the second is the item type override. The third value is an optional increment multiplier for consumables. (feel free to expand the table with any other values you might need (i.e. special initial values, etc.)!)
 -- here are the SM items as an example: https://github.com/Cyb3RGER/sm_ap_tracker/blob/main/scripts/autotracking/item_mapping.lua
 BASE_ANIM_ID = 0
-BASE_KEYITEM_ID = 87
-BASE_UPGRADEITEM_ID = 96
-BASE_MENDOITEM_ID = 134
+BASE_KEYITEM_ID = 91
+BASE_UPGRADEITEM_ID = 100
+BASE_MENDOITEM_ID = 138
 ITEM_MAPPING = {
 	
 	-- ANIMATRONICS
@@ -31,70 +31,74 @@ ITEM_MAPPING = {
 	[BASE_ANIM_ID + 21] = {{"springtrap_key", "toggle"}},
 	[BASE_ANIM_ID + 22] = {{"plushtrap_key", "toggle"}, {"salv4numb0", "progressive"}},
 	[BASE_ANIM_ID + 23] = {{"nmfredbear_key", "toggle"}, {"salv4numb0", "progressive"}},
-	--24, jack-o-bonnie filler line
-	--25, jack-o-chica filler line
-	--26, nightmare_mangle filler line
+	[BASE_ANIM_ID + 24] = {{"pump_bonnie_key", "toggle"}},
+	[BASE_ANIM_ID + 25] = {{"pump_chica_key", "toggle"}},
+	[BASE_ANIM_ID + 26] = {{"nm_mangle_key", "toggle"}},
 	[BASE_ANIM_ID + 27] = {{"nmbb_key", "toggle"}, {"salv4numb0", "progressive"}},
 	[BASE_ANIM_ID + 28] = {{"nightmarionne_key", "toggle"}, {"salv4numb0", "progressive"}},
-	--29, deedee filler line
-	--30, chicas_magic_rainbow filler line
-	[BASE_ANIM_ID + 31] = {{"circus_baby_key", "toggle"}, {"salv5numb0", "progressive"}},
-	[BASE_ANIM_ID + 32] = {{"funtime_freddy_key", "toggle"}, {"salv5numb0", "progressive"}},
-	[BASE_ANIM_ID + 33] = {{"funtime_foxy_key", "toggle"}, {"salv5numb0", "progressive"}},
-	[BASE_ANIM_ID + 34] = {{"ballora_key", "toggle"}, {"salv5numb0", "progressive"}},
-	--35, ennard filler line
-	--36, vlad_and_clara filler line
-	--37, yenndo filler line
-	--38, bonnet filler line
-	[BASE_ANIM_ID + 39] = {{"lolbit_key", "toggle"}, {"salv5numb0", "progressive"}},
-	--40, electrobab filler line
-	[BASE_ANIM_ID + 41] = {{"helpy_key", "toggle"}, {"salv3numb0", "progressive"}},
-	[BASE_ANIM_ID + 42] = {{"molten_freddy_key", "toggle"}},
-	--43, scraptrap filler line - "complete my afton tasks"
-	[BASE_ANIM_ID + 44] = {{"scrap_baby_key", "toggle"}},
-	[BASE_ANIM_ID + 45] = {{"lefty_key", "toggle"}},
-	--46, happy_frog filler line - "hello again dry"
-	[BASE_ANIM_ID + 47] = {{"hippo_key", "toggle"}, {"salv3numb0", "progressive"}},
-	--48, pigpatch filler line
-	--49, neddbear filler line
-	--50, orville filler line
-	--51, trash_gang filler line
-	--52, mr._hugs filler line
-	[BASE_ANIM_ID + 53] = {{"music_man_key", "toggle"}, {"salv3numb0", "progressive"}},
-	[BASE_ANIM_ID + 54] = {{"malhare_key", "toggle"}, {"salv3numb0", "progressive"}},
-	[BASE_ANIM_ID + 55] = {{"dreadbear_key", "toggle"}, {"salv4numb0", "progressive"}},
-	--56, grimm_foxy filler line
-	--57, glamrock_freddy filler line - "MR. HIPPO IS A GOD DAMN NATIONAL TREASURE YOU LITTLE BRAT"
-	--58, roxanne_wolf filler line
-	--59, montgomery_gator filler line
-	--60, glamrock_chica filler line - "ourghh chica"
-	--61, sun_and_moon filler line
-	--62, M.X.E.S. filler line
-	--63, the_mimic filler line - "there is a caar"
-	--64, jackie filler line
-	--65, big_top filler line
-	--66, captain_cobalt filler line - "genuinly i think the first thing people are going to do once they get 4LD skins is make this captain clark from the backrooms"
-	--67, white_tiger filler line
-	--68, sleepy_moon filler line
-	--69, security filler line
-	[BASE_ANIM_ID + 70] = {{"lolzhax_key", "toggle"}, {"salv5numb0", "progressive"}},
-	--71, freddy_frostbear filler line - "sopping wet freddy"
-	[BASE_ANIM_ID + 72] = {{"twistedwolf_key", "toggle"}, {"salv4numb0", "progressive"}},
-	--73, springbonnie? filler line
-	--74, very_important_pig filler line
-	--75, the_reagent filler line
-	[BASE_ANIM_ID + 76] = {{"candy_key", "toggle"}},
-	--77, blank filler line
-	--78, ignited_freddy filler line
-	[BASE_ANIM_ID + 79] = {{"popgoes_key", "toggle"}},
-	--80, archie filler line - "fuckin, idk, archie-pelago or some shit"
-	--81, doofas filler line
+	[BASE_ANIM_ID + 29] = {{"secure_key", "toggle"}},
+	[BASE_ANIM_ID + 30] = {{"endoplush_key", "toggle"}},
+	[BASE_ANIM_ID + 31] = {{"deedee_key", "toggle"}},
+	[BASE_ANIM_ID + 32] = {{"lolbit_key", "toggle"}, {"salv5numb0", "progressive"}},
+	[BASE_ANIM_ID + 33] = {{"foxyexe_key", "toggle"}},
+	[BASE_ANIM_ID + 34] = {{"rainbow_key", "toggle"}},
+	[BASE_ANIM_ID + 35] = {{"circus_baby_key", "toggle"}, {"salv5numb0", "progressive"}},
+	[BASE_ANIM_ID + 36] = {{"funtime_freddy_key", "toggle"}, {"salv5numb0", "progressive"}},
+	[BASE_ANIM_ID + 37] = {{"funtime_foxy_key", "toggle"}, {"salv5numb0", "progressive"}},
+	[BASE_ANIM_ID + 38] = {{"ballora_key", "toggle"}, {"salv5numb0", "progressive"}},
+	[BASE_ANIM_ID + 39] = {{"ennard_key", "toggle"}},
+	[BASE_ANIM_ID + 40] = {{"vladandclara_key", "toggle"}},
+	[BASE_ANIM_ID + 41] = {{"yenndo_key", "toggle"}},
+	[BASE_ANIM_ID + 42] = {{"bonnet_key", "toggle"}},
+	[BASE_ANIM_ID + 43] = {{"elecbab_key", "toggle"}},
+	[BASE_ANIM_ID + 44] = {{"helpy_key", "toggle"}, {"salv3numb0", "progressive"}},
+	[BASE_ANIM_ID + 45] = {{"molten_freddy_key", "toggle"}},
+	[BASE_ANIM_ID + 46] = {{"scraptrap_key", "toggle"}}, -- "complete my afton tasks"
+	[BASE_ANIM_ID + 47] = {{"scrap_baby_key", "toggle"}},
+	[BASE_ANIM_ID + 48] = {{"lefty_key", "toggle"}},
+	[BASE_ANIM_ID + 49] = {{"trashgang_key", "toggle"}},
+	[BASE_ANIM_ID + 50] = {{"mr.hugs_key", "toggle"}},
+	[BASE_ANIM_ID + 51] = {{"happyfrog_key", "toggle"}}, --hello again dry
+	[BASE_ANIM_ID + 52] = {{"hippo_key", "toggle"}, {"salv3numb0", "progressive"}},
+	[BASE_ANIM_ID + 53] = {{"pigpatch_key", "toggle"}},
+	[BASE_ANIM_ID + 54] = {{"neddbear_key", "toggle"}},
+	[BASE_ANIM_ID + 55] = {{"orville_key", "toggle"}},
+	[BASE_ANIM_ID + 56] = {{"music_man_key", "toggle"}, {"salv3numb0", "progressive"}},
+	[BASE_ANIM_ID + 57] = {{"malhare_key", "toggle"}, {"salv3numb0", "progressive"}},
+	[BASE_ANIM_ID + 58] = {{"dreadbear_key", "toggle"}, {"salv4numb0", "progressive"}},
+	[BASE_ANIM_ID + 59] = {{"grimmfoxy_key", "toggle"}},
+	[BASE_ANIM_ID + 60] = {{"lolzhax_key", "toggle"}, {"salv5numb0", "progressive"}},
+	[BASE_ANIM_ID + 61] = {{"frostbear_key", "toggle"}}, -- "sopping wet freddy"
+	[BASE_ANIM_ID + 62] = {{"glamfreddy_key", "toggle"}}, -- "MR. HIPPO IS A GOD DAMN NATIONAL TREASURE YOU LITTLE BRAT"
+	[BASE_ANIM_ID + 63] = {{"roxy_key", "toggle"}},
+	[BASE_ANIM_ID + 64] = {{"monty_key", "toggle"}},
+	[BASE_ANIM_ID + 65] = {{"glamchica_key", "toggle"}}, -- "ourghh chica"
+	[BASE_ANIM_ID + 66] = {{"sunandmoon_key", "toggle"}},
+	[BASE_ANIM_ID + 67] = {{"djmusic_key", "toggle"}},
+	[BASE_ANIM_ID + 68] = {{"mxes_key", "toggle"}},
+	[BASE_ANIM_ID + 69] = {{"mimic_key", "toggle"}}, -- "there is a caar"
+	[BASE_ANIM_ID + 70] = {{"jackie_key", "toggle"}},
+	[BASE_ANIM_ID + 71] = {{"bigtop_key", "toggle"}},
+	[BASE_ANIM_ID + 72] = {{"capcobalt_key", "toggle"}}, -- "genuinly i think the first thing people are going to do once they get 4LD skins is make this captain clark from the backrooms"
+	[BASE_ANIM_ID + 73] = {{"wtiger_key", "toggle"}},
+	[BASE_ANIM_ID + 74] = {{"sleepmoon_key", "toggle"}},
+	[BASE_ANIM_ID + 75] = {{"twistedwolf_key", "toggle"}, {"salv4numb0", "progressive"}},
+	[BASE_ANIM_ID + 76] = {{"vip_key", "toggle"}},
+	[BASE_ANIM_ID + 77] = {{"ralph_key", "toggle"}},
+	[BASE_ANIM_ID + 78] = {{"pitbonnie_key", "toggle"}},
+	[BASE_ANIM_ID + 79] = {{"reagent_key", "toggle"}},
+	[BASE_ANIM_ID + 80] = {{"sparky_key", "toggle"}},
+	[BASE_ANIM_ID + 81] = {{"doofas_key", "toggle"}},
 	[BASE_ANIM_ID + 82] = {{"coffee_key", "toggle"}},
 	[BASE_ANIM_ID + 83] = {{"anim_key", "toggle"}},
 	[BASE_ANIM_ID + 84] = {{"chipper_key", "toggle"}},
-	[BASE_ANIM_ID + 85] = {{"sparky_key", "toggle"}},
-	--86, bon filler line
-	[BASE_ANIM_ID + 87] = {{"rodney_key", "toggle"}},
+	[BASE_ANIM_ID + 85] = {{"candy_key", "toggle"}},
+	[BASE_ANIM_ID + 86] = {{"blank_key", "toggle"}},
+	[BASE_ANIM_ID + 87] = {{"ignited_key", "toggle"}},
+	[BASE_ANIM_ID + 88] = {{"popgoes_key", "toggle"}},
+	[BASE_ANIM_ID + 89] = {{"archie_key", "toggle"}}, -- "fuckin, idk, archie-pelago or some shit"
+	[BASE_ANIM_ID + 90] = {{"bon_key", "toggle"}},
+	[BASE_ANIM_ID + 91] = {{"rodney_key", "toggle"}},
 
     -- KEY ITEMS	
 	[BASE_KEYITEM_ID + 1] = {{"progressive_present", "progressive"}},
@@ -132,21 +136,21 @@ ITEM_MAPPING = {
 	[BASE_UPGRADEITEM_ID + 22] = {{"retina_burner_upgrade", "progressive"}},
 	[BASE_UPGRADEITEM_ID + 23] = {{"spawnkiller_upgrade", "toggle"}},
 	[BASE_UPGRADEITEM_ID + 24] = {{"talbert_files", "toggle"}},
-	--25, crud-for-cash filler line
-	--26, new bulbs filler line
-	--27, elongator filler line
-	--28, childrens_drawings filler line
-	--29, midas_touch filler line
-	--30, supply_closet filler line
-	--31, block1 filler line
-	--32, fredtv filler line
-	--33, improved_insulation filler line - "who the fuck even uses this shit"
-	--34, flashcart filler line
-	--35, lockdown_protocal filler line
-	--36, surround_sound filler line
-	--37, R.A.S.C. filler line
-	--39, supply_closet filler line
-	--40, mini-reaper filler line - "mini peppers"
+
+	[BASE_UPGRADEITEM_ID + 25] = {{"crudcash_upgrade", "progressive"}},
+	[BASE_UPGRADEITEM_ID + 26] = {{"new_bulbs_upgrade", "toggle"}}, 
+	[BASE_UPGRADEITEM_ID + 25] = {{"elongator_upgrade", "progressive"}}, 
+	[BASE_UPGRADEITEM_ID + 28] = {{"childrens_drawings_upgrade", "toggle"}},
+	[BASE_UPGRADEITEM_ID + 29] = {{"midas_touch_upgrade", "toggle"}}, 
+	[BASE_UPGRADEITEM_ID + 30] = {{"supplycloset_upgrade", "progressive"}},
+	[BASE_UPGRADEITEM_ID + 31] = {{"block_1_upgrade", "toggle"}},
+	[BASE_UPGRADEITEM_ID + 32] = {{"fredtv_upgrade", "toggle"}},
+	[BASE_UPGRADEITEM_ID + 33] = {{"improved_insulation_upgrade", "toggle"}}, -- "who the fuck even uses this shit"
+	[BASE_UPGRADEITEM_ID + 34] = {{"flashcart_upgrade", "toggle"}},
+	[BASE_UPGRADEITEM_ID + 35] = {{"lockdown_upgrade", "toggle"}},
+	[BASE_UPGRADEITEM_ID + 36] = {{"surroundsound_upgrade", "toggle"}},
+	[BASE_UPGRADEITEM_ID + 37] = {{"rasc_upgrade", "toggle"}},
+	[BASE_UPGRADEITEM_ID + 38] = {{"mini_reaper_upgrade", "toggle"}},
 
 	-- MENDO SHOP ITEMS
 	[BASE_MENDOITEM_ID + 1] = {{"mimic_ball_shop", "toggle"}},

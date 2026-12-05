@@ -3,7 +3,25 @@
     "name": "Animatronics_Available",
     "location_size": 35,
     "location_border_thickness": 5,
-    "img": "images/maps/animatronic_mapupdated.png"
+    "img": "images/maps/animatronicsavailableclassicchalfix.png"
+  },
+  {
+    "name": "4LD_Animatronics_Available",
+    "location_size": 35,
+    "location_border_thickness": 5,
+    "img": "images/maps/4ldanimatronicsavailablechalfix.png"
+  },
+  {
+    "name": "Standard_Presets",
+    "location_size": 35,
+    "location_border_thickness": 5,
+    "img": "images/maps/standardpreset.png"
+  },
+  {
+    "name": "Special_Presets",
+    "location_size": 35,
+    "location_border_thickness": 5,
+    "img": "images/maps/specialpreset.png"
   },
   {
     "name": "Salvage_1",

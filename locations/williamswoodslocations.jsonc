@@ -1,7 +1,28 @@
 [
   {
     "name": "Willwoods",
-    "access_rules": ["night4compcheck"],
+    "access_rules": [
+      "slacker, easy, salv1numb1, salv2numb1, salv3numb1",
+      "slacker, normal, salv1numb2, salv2numb2, salv3numb2",
+      "slacker, hard, salv1numb3, salv2numb3, salv3numb3",
+      "slacker, lunatic, salv1numb4, salv2numb4, salv3numb4",
+      "money, easy, salv1numb1, salv2numb1, salv3numb1",
+      "money, normal, salv1numb2, salv2numb2, salv3numb2",
+      "money, hard, salv1numb3, salv2numb3, salv3numb3",
+      "money, lunatic, salv1numb4, salv2numb4, salv3numb4",
+      "evil, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, easy, salv1numb1, salv2numb1, salv3numb1",
+      "evil, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, normal, salv1numb2, salv2numb2, salv3numb2",
+      "evil, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, hard, salv1numb3, salv2numb3, salv3numb3",
+      "evil, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, lunatic, salv1numb4, salv2numb4, salv3numb4",
+      "good, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, easy, salv1numb1, salv2numb1, salv3numb1",
+      "good, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, normal, salv1numb2, salv2numb2, salv3numb2",
+      "good, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, hard, salv1numb3, salv2numb3, salv3numb3",
+      "good, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, lunatic, salv1numb4, salv2numb4, salv3numb4",
+      "ultim, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, easy, salv1numb1, salv2numb1, salv3numb1",
+      "ultim, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, normal, salv1numb2, salv2numb2, salv3numb2",
+      "ultim, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, hard, salv1numb3, salv2numb3, salv3numb3",
+      "ultim, freddy_mask_key, bonnie_mask_key, chica_mask_key, progressive_present3, hachet_key, springtrap_key, parts_and_services_key, lefty_key, keypad_code, scrap_baby_key, lunatic, salv1numb4, salv2numb4, salv3numb4"
+    ],
     "children": [
       {
     "name": "Pirate Plunder",

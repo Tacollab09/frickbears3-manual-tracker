@@ -66,6 +66,38 @@
     ]
   },
   {
+    "name": "Custom Night Challenges",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+        "name": "No Presets",
+        "img": "images/items/chalnone.png",
+        "codes": "presets, nonechals",
+        "inherit_codes": false
+      },
+      {
+        "name": "Standard Presets",
+        "img": "images/items/chalclassic.png",
+        "codes": "presets, classicchals",
+        "inherit_codes": false
+      },
+      {
+        "name": "Special Presets",
+        "img": "images/items/chalspecial.png",
+        "codes": "presets, specialchals",
+        "inherit_codes": false
+      },
+      {
+        "name": "Both Presets",
+        "img": "images/items/chalboth.png",
+        "codes": "presets, bothchals",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
     "name": "Goal Ending",
     "type": "progressive",
     "loop": false,

@@ -1,0 +1,223 @@
+[
+    {
+        "name": "Jack-o-Bonnie",
+        "type": "toggle",
+        "codes": "pump_bonnie_key"
+    }, 
+    {
+        "name": "Jack-o-Chica",
+        "type": "toggle",
+        "codes": "pump_chica_key"
+    }, 
+    {
+        "name": "Nightmare Mangle",
+        "type": "toggle",
+        "codes": "NM_Mangle_key"
+    }, 
+    {
+        "name": "DeeDee",
+        "type": "toggle",
+        "codes": "deedee_key"
+    }, 
+    {
+        "name": "Chica's Magic Rainbow",
+        "type": "toggle",
+        "codes": "rainbow_key"
+    }, 
+    {
+        "name": "Ennard",
+        "type": "toggle",
+        "codes": "ennard_key"
+    }, 
+    {
+        "name": "Vlad & Clara",
+        "type": "toggle",
+        "codes": "vladandclara_key"
+    }, 
+    {
+        "name": "Yenndo",
+        "type": "toggle",
+        "codes": "yenndo_key"
+    }, 
+    {
+        "name": "Bonnet",
+        "type": "toggle",
+        "codes": "bonnet_key"
+    }, 
+    {
+        "name": "Electrobab",
+        "type": "toggle",
+        "codes": "elecbab_key"
+    }, 
+    {
+        //HE WHO SCRAPS AND RUNS AWAY, LIVES TO SCRAP ANOTHER DAY
+        "name": "Scraptrap",
+        "type": "toggle",
+        "codes": "scraptrap_key"
+    }, 
+    {
+        "name": "Happy Frog",
+        "type": "toggle",
+        "codes": "happyfrog_key"
+    }, 
+    {
+        "name": "Pigpatch",
+        "type": "toggle",
+        "codes": "pigpatch_key"
+    }, 
+    {
+        "name": "Neddbear",
+        "type": "toggle",
+        "codes": "neddbear_key"
+    }, 
+    {
+        "name": "Orville",
+        "type": "toggle",
+        "codes": "orville_key"
+    }, 
+    {
+        "name": "Trash and the Gang",
+        "type": "toggle",
+        "codes": "trashgang_key"
+    }, 
+    {
+        "name": "Mr. Hugs",
+        "type": "toggle",
+        "codes": "mr.hugs_key"
+    }, 
+    {
+        "name": "Grimm Foxy",
+        "type": "toggle",
+        "codes": "grimmfoxy_key"
+    }, 
+    {
+        "name": "Glamrock Freddy",
+        "type": "toggle",
+        "codes": "glamfreddy_key"
+    }, 
+    {
+        "name": "Roxanne Wolf",
+        "type": "toggle",
+        "codes": "roxy_key"
+    }, 
+    {
+        "name": "Montgomery Gator",
+        "type": "toggle",
+        "codes": "Monty_key"
+    }, 
+    {
+        "name": "Glamrock Chica",
+        "type": "toggle",
+        "codes": "glamchica_key"
+    }, 
+    {
+        "name": "Sun and Moon",
+        "type": "toggle",
+        "codes": "sunandmoon_key"
+    }, 
+    {
+        "name": "M.X.E.S.",
+        "type": "toggle",
+        "codes": "mxes_key"
+    }, 
+    {
+        "name": "The Mimic",
+        "type": "toggle",
+        "codes": "mimic_key"
+    }, 
+    {
+        "name": "Jackie",
+        "type": "toggle",
+        "codes": "jackie_key"
+    }, 
+    {
+        "name": "Big Top",
+        "type": "toggle",
+        "codes": "bigtop_key"
+    }, 
+    {
+        "name": "Captain Cobalt",
+        "type": "toggle",
+        "codes": "capcobalt_key"
+    }, 
+    {
+        "name": "White Tiger",
+        "type": "toggle",
+        "codes": "wtiger_key"
+    }, 
+    {
+        "name": "Sleepy Moon",
+        "type": "toggle",
+        "codes": "sleepmoon_key"
+    }, 
+    {
+        "name": "Security",
+        "type": "toggle",
+        "codes": "secure_key"
+    }, 
+    {
+        "name": "Freddy Frostbear",
+        "type": "toggle",
+        "codes": "frostbear_key"
+    }, 
+    {
+        "name": "Springbonnie?",
+        "type": "toggle",
+        "codes": "pitbonnie_key"
+    }, 
+    {
+        "name": "V.I.P.",
+        "type": "toggle",
+        "codes": "vip_key"
+    }, 
+    {
+        "name": "The Reagent",
+        "type": "toggle",
+        "codes": "reagent_key"
+    }, 
+    {
+        "name": "Blank",
+        "type": "toggle",
+        "codes": "blank_key"
+    }, 
+    {
+        "name": "Ignited Freddy",
+        "type": "toggle",
+        "codes": "ignited_key"
+    }, 
+    {
+        "name": "Archie",
+        "type": "toggle",
+        "codes": "archie_key"
+    }, 
+    {
+        "name": "Doofas",
+        "type": "toggle",
+        "codes": "doofas_key"
+    }, 
+    {
+        "name": "Bon",
+        "type": "toggle",
+        "codes": "bon_key"
+    }, 
+    {
+        "name": "Foxy.EXE",
+        "type": "toggle",
+        "codes": "foxyexe_key"
+    }, 
+    {
+        "name": "Endo Plush",
+        "type": "toggle",
+        "codes": "endoplush_key"
+    }, 
+    {
+        "name": "DJ Music Man",
+        "type": "toggle",
+        "codes": "djmusic_key"
+    }, 
+    {
+        "name": "Ralph",
+        "type": "toggle",
+        "codes": "ralph_key"
+    }
+]

@@ -5,9 +5,32 @@
           "money"
     ],
     "access_rules": [
-      "talbert_files, night5compcheck"
+      "easy, talbert_files, salv1numb1, salv2numb1, salv3numb1, salv4numb1",
+      "normal, talbert_files, salv1numb2, salv2numb2, salv3numb2, salv4numb2",
+      "hard, talbert_files, salv1numb3, salv2numb3, salv3numb3, salv4numb3",
+      "lunatic, talbert_files, salv1numb4, salv2numb4, salv3numb4, salv4numb4"
     ],
     "children": [
+  {
+    "name": "Circus Sorter",
+    "sections": [
+      {
+        "name": "Collect Circus Sorter Arcade Board",
+        "item_count": 1
+      },
+      {
+        "name": "Collect Circus Sorter Present",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Salvage_5",
+        "x": 978,
+        "y": 398
+      }
+    ]
+  },  
   {
     "name": "Ballora",
     "sections": [
@@ -92,7 +115,7 @@
     "name": "Lolzhax",
     "sections": [
       {
-        "name": "Inspect Lolhax",
+        "name": "Inspect Lolzhax",
         "item_count": 1
       }
     ],

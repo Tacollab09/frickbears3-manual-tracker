@@ -1,7 +1,6 @@
 [
   {
     "name": "FreddyFazbears",
-    "access_rules": ["night1compcheck"],
     "children": [
     
       {
@@ -66,10 +65,10 @@
     ]
   },
   {
-    "name": "Endo",
+    "name": "Endoskeleton",
     "sections": [
       {
-        "name": "Inspect Endo",
+        "name": "Inspect Endoskeleton",
         "item_count": 1
       }
     ],

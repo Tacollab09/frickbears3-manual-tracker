@@ -1,0 +1,628 @@
+[
+  {
+    "name": "Standard Presets",
+    "visibility_rules": [
+      "classicchals", "bothchals"
+    ],
+    "children": [
+    
+      {
+    "name": "Era of '87",
+    "access_rules": [
+      "withered_freddy_key, withered_bonnie_key, withered_chica_key, withered_foxy_key, toy_freddy_key, toy_bonnie_key, toy_chica_key, mangle_key, puppet_key, bb_key, golden_freddy_key, endo_key, jj_key, shadow_freddy_key, rwqfsfasxc_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Era of '87' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 116
+      }
+    ]
+  },
+  {
+    "name": "Rabbit Season",
+    "access_rules": [
+      "bonnie_key, withered_bonnie_key, toy_bonnie_key, rwqfsfasxc_key, springtrap_key, plushtrap_key, malhare_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Rabbit Season' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 178
+      }
+    ]
+  },
+  {
+    "name": "Rabbit Season 2",
+    "access_rules": [
+      "bonnie_key, withered_bonnie_key, toy_bonnie_key, rwqfsfasxc_key, springtrap_key, plushtrap_key, jack-o-bonnie_key, malhare_key, mxes_key, pitbonnie_key, bon_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Rabbit Season 2' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 240
+      }
+    ]
+  },
+  {
+    "name": "Window Watchers",
+    "access_rules": [
+      "endo_key, withered_freddy_key, withered_foxy_key, puppet_key, dreadbear_key, plushtrap_key, candy_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Window Watchers' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 302
+      }
+    ]
+  },
+  {
+    "name": "Window Watchers 2",
+    "access_rules": [
+      "endo_key, withered_freddy_key, withered_foxy_key, plushtrap_key, jack-o-chica_key, deedee_key, mr._hugs_key, dreadbear_key, grimmfoxy_key, roxy_key, monty_key, glamchica_key, ignited_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Window Watchers 2' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 364
+      }
+    ]
+  },
+  {
+    "name": "Ladies' Night",
+    "access_rules": [
+      "phantoms_key, chica_key, withered_chica_key, toy_chica_key, jj_key, circus_baby_key, ballora_key scrap_baby_key, mangle_key, puppet_key, lolbit_key, funtime_foxy_key, molten_freddy_key, lefty_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Ladies' Night' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 426
+      }
+    ]
+  },
+  {
+    "name": "Ladies' Night 2",
+    "access_rules": [
+      "chica_key, withered_chica_key, toy_chica_key, jack-o-chica_key, glamchica_key, jj_key, deedee_key, rainbow_key, circus_baby_key, ballora_key, bonnet_key, scrap_baby_key, happyfrog_key, roxy_key, jackie_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Ladies' Night 2' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 489
+      }
+    ]
+  },
+  {
+    "name": "Back Attack",
+    "access_rules": [
+      "yenndo_key, scraptrap_key, happyfrog_key, bon_key, grimmfoxy_key, glamchica_key, pitbonnie_key, ignited_key, rainbow_key, sunandmoon_baby_key, mimic_key, blank_key, archie_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Back Attack' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 551
+      }
+    ]
+  },
+  {
+    "name": "Old Friends",
+    "access_rules": [
+      "freddy_key, bonnie_key, chica_key, foxy_key, golden_freddy_key, endo_key, withered_bonnie_key, withered_chica_key, mangle_key, puppet_key, bb_key, rwqfsfasxc_key, nmfredbear_key, nightmarionne_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Old Friends' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 613
+      }
+    ]
+  },
+  {
+    "name": "New Friends",
+    "access_rules": [
+      "bb_key, shadow_freddy_key, plushtrap_key, circus_baby_key, funtime_freddy_key, funtime_foxy_key, ballora_key, helpy_key, music_man_key, dreadbear_key, sparky_key, coffee_key, animdude_key, chipper_key, candy_key, popgoes_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'New Friends' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 675
+      }
+    ]
+  },
+  {
+    "name": "Even a Bear!",
+    "access_rules": [
+      "phantoms_key, freddy_key, golden_freddy_key, toy_freddy_key, shadow_freddy_key, nm_freddy_key, funtime_freddy_key, helpy_key, molten_freddy_key, lefty_key, dreadbear_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Even a Bear!' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 737
+      }
+    ]
+  },
+  {
+    "name": "The Second Coming",
+    "access_rules": [
+      "withered_freddy_key, withered_foxy_key, toy_freddy_key, toy_bonnie_key, toy_chica_key, phantom_key, springtrap_key, nmbb_key, lolbit_key, molten_freddy_key, scrap_baby_key, lefty_key, hippo_key, malhare_key, lolzhax_key, twistedwolf_key, rodney_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'The Second Coming' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Standard_Presets",
+        "x": 1280,
+        "y": 799
+      }
+    ]
+  }
+    ]
+  },
+  {
+    "name": "Special Presets",
+    "visibility_rules": [
+      "specialchals", "bothchals"
+    ],
+    "children": [
+      {
+    "name": "Withered Without You",
+    "access_rules": [
+      "withered_freddy_key, withered_bonnie_key, withered_chica_key, withered_foxy_key, puppet_key, ignited_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Withered Without You' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 116
+      }
+    ]
+  },
+  {
+    "name": "Blind Mode",
+    "access_rules": [
+      "bb_key, shadow_freddy_key, freddy_key, foxy_key, withered_chica_key, toy_bonnie_key, molten_freddy_key, scrap_baby_key, hippo_key, sparky_key, bonnie_key, chica_key, nightmarionne_key, music_man"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Blind Mode' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 178
+      }
+    ]
+  },
+  {
+    "name": "You Bring a Light?",
+    "access_rules": [
+      "shadow_freddy_key, withered_foxy_key, rwqfsfasxc_key, jack-o-bonnie_key, grimmfoxy_key, monty_key, capcobalt_key, ignited_key, endo_key, nightmarionne_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'You Bring a Light?' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 240
+      }
+    ]
+  },
+  {
+    "name": "Deafening",
+    "access_rules": [
+      "music_man_key, freddy_key, toy_chica_key, bb_key, jj_key, springtrap_key, scrap_baby_key, dreadbear_key, rwqfsfasxc_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Deafening' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 302
+      }
+    ]
+  },
+  {
+    "name": "What's On TV?",
+    "access_rules": [
+      "funtime_freddy_key, reagent_key, freddy_key, bonnie_key, chica_key, foxy_key, vladandclara_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'What's On TV?' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 364
+      }
+    ]
+  },
+  {
+    "name": "Watchful Eye",
+    "access_rules": [
+      "malhare_key, foxy_key, toy_freddy_key, puppet_key, circus_baby_key, funtime_freddy_key, funtime_foxy_key, ballora_key, scrap_baby_key, lefty_key, sparky_key, popgoes_key, freddy_key, bonnie_key, chica_key, springtrap_key, nmbb_key, lolbit_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Watchful Eye' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 426
+      }
+    ]
+  },
+  {
+    "name": "Gaming Hard?",
+    "access_rules": [
+      "toy_freddy_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Gaming Hard?' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 489
+      }
+    ]
+  },
+  {
+    "name": "Embodiment of Scarlet Rainbow",
+    "access_rules": [
+      "rainbow_key, doofas_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Embodiment of Scarlet Rainbow' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 551
+      }
+    ]
+  },
+  {
+    "name": "Paddleball Panic",
+    "access_rules": [
+      "shadow_freddy_key, coffee_key, helpy_key, foxy_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Paddleball Panic' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 613
+      }
+    ]
+  },
+  {
+    "name": "Paddleball Panic X",
+    "access_rules": [
+      "shadow_freddy_key, coffee_key, doofas_key, rainbow_key foxy_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Paddleball Panic X' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 675
+      }
+    ]
+  },
+  {
+    "name": "The General's Challenge",
+    "access_rules": [
+      "animdude_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'The General's Challenge' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 737
+      }
+    ]
+  },
+  {
+    "name": "Chipper's Revenge",
+    "access_rules": [
+      "chipper_key, lolbit_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Chipper's Revenge' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 799
+      }
+    ]
+  },
+  {
+    "name": "Blank's Art School",
+    "access_rules": [
+      "blank_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Blank's Art School' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 861
+      }
+    ]
+  },
+  {
+    "name": "Token Trouble",
+    "access_rules": [
+      "deedee_key, glamchica_key, sleepmoon_key, lolbit_key, circus_baby_key, chipper_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Token Trouble' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 923
+      }
+    ]
+  },
+  {
+    "name": "Camera Whack-a-Mole",
+    "access_rules": [
+      "malhare_key, puppet_key, springtrap_key, ballora_key, scrap_baby_key, mxes_key, sparky_key, popgoes_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Camera Whack-a-Mole' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 1281,
+        "y": 986
+      }
+    ]
+  },
+  {
+    "name": "Are You Smarter Than a Frog?",
+    "access_rules": [
+      "happyfrog_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Are You Smarter Than a Frog?' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 773,
+        "y": 116
+      }
+    ]
+  },
+  {
+    "name": "Archie Armageddon",
+    "access_rules": [
+      "archie_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Archie Armageddon' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 773,
+        "y": 178
+      }
+    ]
+  },
+  {
+    "name": "Archie Armageddon 2",
+    "access_rules": [
+      "archie_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Archie Armageddon 2' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 773,
+        "y": 241
+      }
+    ]
+  },
+  {
+    "name": "Minute 2 Win It",
+    "access_rules": [
+      "shadow_freddy_key, circus_baby_key, coffee_key, animdude_key, chipper_key, ballora_key, toy_freddy_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'Minute 2 Win It' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 773,
+        "y": 302
+      }
+    ]
+  },
+  {
+    "name": "The LolzHax Shuffle",
+    "access_rules": [
+      "lolzhax_key, puppet_key"
+    ],
+    "sections": [
+      {
+        "name": "Complete 'The LolzHax Shuffle' Preset",
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "Special_Presets",
+        "x": 773,
+        "y": 364
+      }
+    ]
+  }
+    ]
+  }
+  
+]

@@ -1,7 +1,28 @@
 [
   {
     "name": "NewFreddyFazbears",
-    "access_rules": ["night2compcheck"],
+    "access_rules": [
+      "slacker, easy, salv1numb1",
+      "slacker, normal, salv1numb2",
+      "slacker, hard, salv1numb3",
+      "slacker, lunatic, salv1numb4",
+      "money, easy, salv1numb1",
+      "money, normal, salv1numb2",
+      "money, hard, salv1numb3",
+      "money, lunatic, salv1numb4",
+      "evil, hachet_key, springtrap_key, easy, salv1numb1",
+      "evil, hachet_key, springtrap_key, normal, salv1numb2",
+      "evil, hachet_key, springtrap_key, hard, salv1numb3",
+      "evil, hachet_key, springtrap_key, lunatic, salv1numb4",
+      "good, freddy_mask_key, progressive_present1, easy, salv1numb1",
+      "good, freddy_mask_key, progressive_present1, normal, salv1numb2",
+      "good, freddy_mask_key, progressive_present1, hard, salv1numb3",
+      "good, freddy_mask_key, progressive_present1, lunatic, salv1numb4",
+      "ultim, freddy_mask_key, progressive_present1, hachet_key, springtrap_key, easy, salv1numb1",
+      "ultim, freddy_mask_key, progressive_present1, hachet_key, springtrap_key, normal, salv1numb2",
+      "ultim, freddy_mask_key, progressive_present1, hachet_key, springtrap_key, hard, salv1numb3",
+      "ultim, freddy_mask_key, progressive_present1, hachet_key, springtrap_key, lunatic, salv1numb4"
+    ],
     "children": [
       {
     "name": "Puppet Patrol",
