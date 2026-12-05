@@ -201,7 +201,7 @@
             },
             {
               "type": "group",
-              "header": "Night Checker and Salvage Animatronic Tracker",
+              "header": "Salvage Animatronic Tracker",
               "dock": "left",
               "content": {
                 "type": "layout",

@@ -8,10 +8,10 @@ BASE_MENDOITEM_ID = 138
 ITEM_MAPPING = {
 	
 	-- ANIMATRONICS
-	[BASE_ANIM_ID + 1] = {{"freddy_key", "toggle"}, {"salv1numb0", "progressive"}},
-	[BASE_ANIM_ID + 2] = {{"bonnie_key", "toggle"}, {"salv1numb0", "progressive"}},
-	[BASE_ANIM_ID + 3] = {{"chica_key", "toggle"}, {"salv2numb0", "progressive"}},
-	[BASE_ANIM_ID + 4] = {{"foxy_key", "toggle"}, {"salv2numb0", "progressive"}},
+	[BASE_ANIM_ID + 1] = {{"freddy_key", "toggle"}},
+	[BASE_ANIM_ID + 2] = {{"bonnie_key", "toggle"}},
+	[BASE_ANIM_ID + 3] = {{"chica_key", "toggle"}},
+	[BASE_ANIM_ID + 4] = {{"foxy_key", "toggle"}},
 	[BASE_ANIM_ID + 5] = {{"golden_freddy_key", "toggle"}, {"salv1numb0", "progressive"}},
 	[BASE_ANIM_ID + 6] = {{"endo_key", "toggle"}, {"salv1numb0", "progressive"}},
 	[BASE_ANIM_ID + 7] = {{"withered_freddy_key", "toggle"}, {"salv1numb0", "progressive"}},
