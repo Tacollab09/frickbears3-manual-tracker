@@ -9,7 +9,7 @@
   // enables SNES memory autotracking interface - remove/change if not needed
   "platform": "apmanual",
   "author": "Tacollab09",
-  "versions_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/blob/main/versions.json",
+  "versions_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/main/versions.json",
   "min_poptracker_version": "0.25.9",
   // put the version you tested against here!
   "target_poptracker_version": "0.35.3",
