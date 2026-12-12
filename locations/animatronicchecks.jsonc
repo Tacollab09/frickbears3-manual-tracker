@@ -478,7 +478,8 @@
         "visibility_rules": [
           //jumpscaresanity check
           "deathenabled"
-        ]
+        ],
+        "access_rules":["bb_key", "lunatic"]
       },
       {
         "name": "View BB's Gallery Entry",
@@ -1443,10 +1444,6 @@
           //jumpscaresanity check
           "deathenabled"
         ]
-      },
-      {
-        "name": "View Felix's Gallery Entry",
-        "item_count": 1
       }
     ],
     "map_locations": [
@@ -1470,10 +1467,6 @@
           //jumpscaresanity check
           "deathenabled"
         ]
-      },
-      {
-        "name": "View Funtime Chica's Gallery Entry",
-        "item_count": 1
       }
     ],
     "map_locations": [
