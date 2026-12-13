@@ -3,7 +3,7 @@
         {
             "package_version": "1.3.2",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.3.2/frickbears3-manual-tracker.1.3.2.zip",
-            "sha256": "sha256:10c234410c1073161d7c2be9402e37b3da71806fc04534a6162b97e2f76c1ddd",
+            "sha256": "10c234410c1073161d7c2be9402e37b3da71806fc04534a6162b97e2f76c1ddd",
             "changelog": [
                 "Fixes Crud-2-Cash's name being set as 'Crud-to-Cash'",
                 "Fixes Crud-2-Cash not updating due to a duplicated ID"
