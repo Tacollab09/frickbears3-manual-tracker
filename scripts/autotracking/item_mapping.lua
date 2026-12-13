@@ -139,7 +139,7 @@ ITEM_MAPPING = {
 
 	[BASE_UPGRADEITEM_ID + 25] = {{"crudcash_upgrade", "progressive"}},
 	[BASE_UPGRADEITEM_ID + 26] = {{"new_bulbs_upgrade", "toggle"}}, 
-	[BASE_UPGRADEITEM_ID + 25] = {{"elongator_upgrade", "progressive"}}, 
+	[BASE_UPGRADEITEM_ID + 27] = {{"elongator_upgrade", "progressive"}}, 
 	[BASE_UPGRADEITEM_ID + 28] = {{"childrens_drawings_upgrade", "toggle"}},
 	[BASE_UPGRADEITEM_ID + 29] = {{"midas_touch_upgrade", "toggle"}}, 
 	[BASE_UPGRADEITEM_ID + 30] = {{"supplycloset_upgrade", "progressive"}},

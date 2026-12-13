@@ -191,7 +191,7 @@
     "codes": "rasc_upgrade"
   },
   {
-    "name": "Crud-to-Cash",
+    "name": "Crud-2-Cash",
     "type": "progressive",
     "allow_disabled": true,
     "initial_stage_idx": 0,
