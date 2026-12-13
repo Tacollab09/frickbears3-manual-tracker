@@ -3,16 +3,18 @@
         {
             "package_version": "1.3.1",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.3.1/frickbears3-manual-tracker.1.3.1.zip",
+            "sha256": "29d67ce63df234e8c32a6098b87be8eff8920efbac847cb61f50c6fcbf17edd8",
             "changelog": [
                 "fixed bb logic",
                 "fixed deedee logic",
                 "removed childrens drawings",
-                "removed felix and funtime chica gallery locations"
+                "removed felix and funtime chica gallery locationss"
             ]
         },
         {
             "package_version": "1.3.0",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.3.0/frickbears3-manual-tracker.1.3.0.zip",
+            "sha256": "623f6409945132b553a948524497bdc93930cc81dd56caa9ac4fa6ce526931ab",
             "changelog": [
                 "The 4 Layers Down Update"
             ]
@@ -20,6 +22,7 @@
         {
             "package_version": "1.2.1",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.2.1/frickbears3-manual-tracker.1.2.1.zip",
+            "sha256": "998e6e38d0b09ce752b2fd4f80757d1c3bc7878a189a9645f22939e2471aee30",
             "changelog": [
                 "minor id update (its now broken again)"
             ]
@@ -27,6 +30,7 @@
         {
             "package_version": "1.2.0",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.2.0/frickbears3-manual-tracker.1.2.0.zip",
+            "sha256": "acbe10880f6a8288d661360cef5f49b52427cecfd1e700a1c1e87bef801e5b91",
             "changelog": [
                 "the logic rewrite update",
                 "All of the Route Progression Locations",
@@ -37,6 +41,7 @@
         {
             "package_version": "1.1.1",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.1.1/frickbears3-manual-tracker.1.1.1.zip",
+            "sha256": "750b36359275ecc1b7ea32b62304405735bc9a38a39641b61f4c2ee09f31e76b",
             "changelog": [
                 "made it so the auto-vertical tracker mode doesnt look like bad"
             ]
@@ -44,6 +49,7 @@
         {
             "package_version": "1.1.0",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.1.0/frickbears3-manual-tracker.1.1.0.zip",
+            "sha256": "f8b576d6085610e10d884396f1bd9efe056e79e5074939e7facc4aba18fbb3e0",
             "changelog": [
                 "Updates the logic on the evil/good locations in salvages, to line up with the manuals logic, so they only show up on the associated route",
                 "Renames '395248' to 'Wall Code' to line up with the manual",
@@ -54,6 +60,7 @@
         {
             "package_version": "1.0.9.1",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.0.9.1/frickbears3-manual-tracker.1.0.9.1.zip",
+            "sha256": "4213dacd6ed2790c2c2c54351fe1c0f3a4acd1a8d644c952325d8ac70aba6edc",
             "changelog": [
                 "fixes a minor logical error with scrap baby and molten freddy, literally its just removing two numbers"
             ]
@@ -61,6 +68,7 @@
         {
             "package_version": "1.0.9",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.0.9/frickbears3-manual-tracker.1.0.9.zip",
+            "sha256": "032dd090b7c7f5d26566195f49abdfb94c1903b3a749f31286575118db43d57a",
             "changelog": [
                 "Instead of using the Nightcheck Items for the Nights access rule, instead it uses the previous night's animatronic tracker restriction, the Nightcheck items still exists, just not used for anything logically in Route Progression",
                 "Updated the Broadcast View to instead be vertical, and to be nicer on the eyes",
@@ -71,6 +79,7 @@
         {
             "package_version": "1.0.8.1",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.0.8.1/frickbears3-manual-tracker.1.0.8.1.zip",
+            "sha256": "b707f22cf0b2e25324a041a83cce4fa28e01764e6483372128a842e581b64c75",
             "changelog": [
                 "BB'S LOGIC SHOULD BE FIXED, I SWEAR, IF IT ISNT, IM GOING TO SCREAM AT SOMEONE"
             ]
@@ -78,6 +87,7 @@
         {
             "package_version": "1.0.8",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.0.8/frickbears3-manual-tracker.1.0.8.zip",
+            "sha256": "1ba49bac31e3ce10f8f021ec8c5021055e026fef7a86a26cae8145c4645165a3",
             "changelog": [
                 "BB's Logic ACTUALLY fixed this time",
                 "JJ's item id now lines up properly"
@@ -86,6 +96,7 @@
         {
             "package_version": "1.0.7",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.0.7/frickbears3-manual-tracker.1.0.7.zip",
+            "sha256": "15483fc1c47edeab54900e659917a8c46de8a6e0b9e0a2bd26da6b3d33a1f10e",
             "changelog": [
                 "small update so the tracker bg isnt just a black void, other than that not much else"
             ]
@@ -93,6 +104,7 @@
         {
             "package_version": "1.0.6",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.0.6/frickbears3-manual-tracker.1.0.6.zip",
+            "sha256": "68cea5c454a578f515dd957bcbfa8c65421854b488d7867818ab42490301c67c",
             "changelog": [
                 "BB logic Fixed",
                 "Felix logic Fixed"
@@ -101,13 +113,15 @@
         {
             "package_version": "1.0.5",
             "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/update-v1.0.5/frickbears3-manual-tracker.1.0.5.zip",
+            "sha256": "bd99a716a1d4df3ef9b7adc982117717a749744f7fc0c6df0aec17e489500cce",
             "changelog": [
                 "Felix's Jumpscare location check now uses the same logic BB does"
             ]
         },
         {
             "package_version": "1.0.4",
-            "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/release-version/frickbears3-manual-tracker.1.0.4.zip", 
+            "download_url": "https://github.com/Tacollab09/frickbears3-manual-tracker/releases/download/release-version/frickbears3-manual-tracker.1.0.4.zip",
+            "sha256": "d0fc62685a626204204d524bcf15e3f1add8ca643faa9015518efa61e2d03261", 
             "changelog": [
                "bugfixes",
                "Salvages not checking if a night has been cleared, so it always showed as 'Available'",
